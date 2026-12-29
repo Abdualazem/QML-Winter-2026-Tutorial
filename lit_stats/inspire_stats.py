@@ -140,8 +140,15 @@ def quantum_share(counts: dict[int, int], ml_counts: dict[int, int]) -> dict[int
     return {y: counts[y] / ml_counts[y] for y in counts if ml_counts.get(y)}
 
 
+def cache_date(cache: Path = CACHE) -> date:
+    """Date on which the INSPIRE snapshot in `cache` was taken."""
+    return date.fromisoformat(json.loads(Path(cache).read_text())["date"])
+
+
 def plot_counts(counts: dict[int, int], share: dict[int, float] | None = None, out: Path | None = None,
-                first_year: int = 2015):
+                first_year: int = 2015, as_of: date | None = None):
+    """Bar chart of papers per year. The year of `as_of` (the snapshot date; default today) is drawn lighter and
+    labelled with the month the count stops, because that year is not complete."""
     import matplotlib
     if out is not None:
         matplotlib.use("Agg")
@@ -149,7 +156,8 @@ def plot_counts(counts: dict[int, int], share: dict[int, float] | None = None, o
     start = max(first_year, min(counts)) if counts else first_year
     years = list(range(start, max(counts) + 1)) if counts else []
     vals = [counts.get(y, 0) for y in years]
-    this_year = date.today().year
+    as_of = as_of or date.today()
+    this_year = as_of.year
     fig, ax = plt.subplots(figsize=(9, 5))
     ax.bar(years, vals, color=["#9DB4CC" if y == this_year else "#1F3A5F" for y in years])
     for y, v in zip(years, vals):
@@ -159,7 +167,7 @@ def plot_counts(counts: dict[int, int], share: dict[int, float] | None = None, o
     ax.set_xticks(years)
     ax.spines[["top"]].set_visible(False)
     if this_year in years:
-        ax.text(this_year, counts.get(this_year, 0) * 0.5, "to\n" + date.today().strftime("%b"), ha="center",
+        ax.text(this_year, counts.get(this_year, 0) * 0.5, "to\n" + as_of.strftime("%b"), ha="center",
                 fontsize=9, color="white")
     if share:
         ax2 = ax.twinx()

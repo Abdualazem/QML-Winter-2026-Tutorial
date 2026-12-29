@@ -1,6 +1,6 @@
 """CEPC e+e- -> ZH -> jj γγ (signal) vs e+e- -> (Z/γ*) γγ (background) for the tutorial.
 
-The data come from the simulation used in Fadol et al., IJMPA (2023), arXiv:2209.12788 (see data/README.md).
+The data come from the simulation used in Fadol et al., IJMPA 39 (2024) 2450007, arXiv:2209.12788 (see data/README.md).
 """
 from __future__ import annotations
 

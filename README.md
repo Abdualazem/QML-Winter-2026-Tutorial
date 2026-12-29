@@ -34,16 +34,27 @@ For the one pip package (PennyLane), run `pip config set global.index-url https:
 
 ## Notebooks
 
+Slide numbers refer to the lecture deck *Quantum Machine Learning for High Energy Physics*.
+All notebooks use the same notation: $d$ = number of features per event, $n$ = number of qubits, $N$ = number of events,
+$S$ = number of shots.
+
 | # | Notebook | Framework | What you do | Slides | Runtime* |
 |---|---|---|---|---|---|
-| 00 | `00_setup_check` | all | check the installation | — | 5 s |
-| 01 | `01_simulating_a_qc` | NumPy, PennyLane | write a state-vector simulator from scratch; the 2ⁿ memory wall; shot noise; noise | *What we need from the earlier QC sessions* (optional warm-up) | 5 s |
-| 02 | `02_data_encoding` | PennyLane, Qiskit | basis / angle / amplitude / ZZ encodings of a CEPC event; cost of data loading; data re-uploading | Ch. 1: *Basis / Angle / Amplitude encoding*, *ZZ feature map*, *Data re-uploading*, *Encodings compared* | 20 s |
-| 03 | `03_qsvm_vs_svm` | Qiskit | QSVM on CEPC e⁺e⁻→ZH vs classical SVM; kernel bandwidth; AUC vs training size with error bars | Ch. 2 *Family 2: quantum kernels*; Ch. 3 *Classification 2–3* (CEPC); Ch. 4 *Kernel concentration* | 65 s |
-| 04 | `04_variational_classifier` | PennyLane + PyTorch | train a variational quantum classifier; compare with MLP and XGBoost over 3 seeds | Ch. 2 *Family 3: VQC*, *Fourier view*; Ch. 3 *Classification 4* | 15 s |
-| 05 | `05_barren_plateaus` | PennyLane | parameter-shift rule by hand; barren plateaus for global vs local costs | Ch. 2 *Family 3* (parameter shift); Ch. 4 *Barren plateaus*, *pincer* | 40 s |
-| 06 | `06_kernel_concentration` | Qiskit | kernel concentration on real data, and the bandwidth fix | Ch. 4 *Kernel concentration* | 10 s |
-| 07 | `07_literature_stats` | Python | count QML-for-HEP papers on INSPIRE and in the HEPML Living Review | Outlook: *The field in numbers* | 2 s |
+| 00 | `00_setup_check` | all | check the installation | none | 5 s |
+| 01 | `01_simulating_a_qc` | NumPy, PennyLane | write a state-vector simulator from scratch; the 2ⁿ memory wall; shot noise; noise | 24 (the rest is a recap of the earlier quantum-computing sessions) | 5 s |
+| 02 | `02_data_encoding` | PennyLane, Qiskit | basis, angle, amplitude and ZZ encodings of a CEPC event; cost of data loading; data re-uploading | 7–14 (Part 1) | 25 s |
+| 03 | `03_qsvm_vs_svm` | Qiskit | QSVM on CEPC e⁺e⁻→ZH against a classical SVM; kernel bandwidth; AUC against training size with error bars | 20, 25, 33, 39 | 65 s |
+| 04 | `04_variational_classifier` | PennyLane + PyTorch | train a variational quantum classifier; compare with an MLP and XGBoost over 3 seeds | 21, 34, 39 | 15 s |
+| 05 | `05_barren_plateaus` | PennyLane | parameter-shift rule by hand; barren plateaus for global and local costs | 21, 26, 27 | 45 s |
+| 06 | `06_kernel_concentration` | Qiskit | kernel concentration on real data, and the bandwidth fix | 25 | 10 s |
+| 07 | `07_literature_stats` | Python | count QML-for-HEP papers on INSPIRE and in the HEPML Living Review | 46 | 2 s |
+
+Abbreviations: CEPC, Circular Electron Positron Collider; QSVM and SVM, (quantum) support vector machine;
+AUC, area under the ROC (receiver operating characteristic) curve; MLP, multilayer perceptron; QML, quantum machine
+learning. Each notebook defines the ones it uses.
+
+Every exercise has a solution in a collapsed cell below it. The solutions were run and their expected output is written
+in the comments.
 
 \*Measured on an Apple-silicon laptop. Expect 2–3× longer on older machines.
 
@@ -84,6 +95,6 @@ Run the tests with `INSPIRE_OFFLINE=1 pytest tests -q` (about 3 minutes).
 ## Data and credits
 
 - CEPC samples: A. Fadol, Q. Sha, Y. Fang, Z. Li, S. Qian, Y. Xiao, *Application of quantum machine learning in a Higgs
-  physics study at the CEPC*, Int. J. Mod. Phys. A (2023), [arXiv:2209.12788](https://arxiv.org/abs/2209.12788).
+  physics study at the CEPC*, Int. J. Mod. Phys. A 39 (2024) 2450007, [arXiv:2209.12788](https://arxiv.org/abs/2209.12788).
 - Earlier version of the QSVM tutorial: [github.com/Abdualazem/Quantum-machine-learning-in-HEP](https://github.com/Abdualazem/Quantum-machine-learning-in-HEP).
 - Key references for each notebook are cited in its first cell and on the slides.

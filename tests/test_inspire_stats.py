@@ -54,3 +54,11 @@ def test_living_review_counts():
 def test_plot_fills_empty_years():
     fig = st.plot_counts({2017: 1, 2019: 3})
     assert len(fig.axes[0].patches) == 3
+
+
+def test_plot_marks_snapshot_year():
+    from datetime import date
+    fig = st.plot_counts({2025: 3, 2026: 4}, as_of=date(2026, 11, 26))
+    bars = fig.axes[0].patches
+    assert bars[0].get_facecolor() != bars[1].get_facecolor()          # 2026 is drawn lighter: incomplete year
+    assert any(t.get_text() == "to\nNov" for t in fig.axes[0].texts)
