@@ -1,0 +1,35 @@
+# Quantum ML for HEP tutorial — 2026 Winter School, Haikou
+#   conda env create -f environment.yml && conda activate qml-hep && jupyter lab
+name: qml-hep
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4
+  - scipy=1.17
+  - pandas=3.1
+  - matplotlib=3.11
+  - scikit-learn=1.9
+  - xgboost=3.4
+  - pytorch=2.14.*=cpu_* # conda-forge CPU build: one OpenMP runtime shared with xgboost/sklearn
+  - qiskit=2.6
+  - qiskit-aer=0.18
+  - qiskit-machine-learning=0.9
+  - pylatexenc
+  - autograd           # PennyLane dependencies, listed so conda (not pip) installs them
+  - gast
+  - termcolor
+  - networkx
+  - rustworkx
+  - jupyterlab=4.6
+  - ipywidgets
+  - ipykernel
+  - requests
+  - pytest
+  - nbclient=0.11
+  - nbformat
+  - pip
+  - pip:
+      - pennylane==0.45.1   # conda-forge build is outdated (0.36)
+variables:
+  PYTHONNOUSERSITE: "1"     # ignore ~/.local packages that would shadow the env

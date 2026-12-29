@@ -1,0 +1,89 @@
+# Quantum Machine Learning for High Energy Physics — hands-on tutorial
+
+2026 Winter School on Artificial Intelligence and Quantum Computing for High Energy Physics, Hainan Normal University, Haikou.
+
+Companion to the lecture *Quantum Machine Learning for High Energy Physics*. Every idea on the slides has a notebook here.
+Everything runs on a laptop CPU with simulators. No quantum hardware, GPU or cloud account is needed.
+
+## Install (once, ~10 minutes)
+
+You need [Miniforge](https://github.com/conda-forge/miniforge) or Anaconda/Miniconda.
+
+```bash
+git clone <this repository>
+cd <repository>
+
+export PYTHONNOUSERSITE=1            # Windows (cmd): set PYTHONNOUSERSITE=1
+conda env create -f environment.yml  # creates the environment "qml-hep"
+conda activate qml-hep
+jupyter lab
+```
+
+Open `notebooks/00_setup_check.ipynb` and run all cells. If every cell prints `OK`, you are ready.
+
+**In mainland China,** downloads are faster through the Tsinghua mirror. Add this to `~/.condarc` *before* creating the environment:
+
+```yaml
+channels:
+  - conda-forge
+custom_channels:
+  conda-forge: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud
+```
+
+For the one pip package (PennyLane), run `pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple` first.
+
+## Notebooks
+
+| # | Notebook | Framework | What you do | Slides | Runtime* |
+|---|---|---|---|---|---|
+| 00 | `00_setup_check` | all | check the installation | — | 5 s |
+| 01 | `01_simulating_a_qc` | NumPy, PennyLane | write a state-vector simulator from scratch; the 2ⁿ memory wall; shot noise; noise | *What we need from the earlier QC sessions* (optional warm-up) | 5 s |
+| 02 | `02_data_encoding` | PennyLane, Qiskit | basis / angle / amplitude / ZZ encodings of a CEPC event; cost of data loading; data re-uploading | Ch. 1: *Basis / Angle / Amplitude encoding*, *ZZ feature map*, *Data re-uploading*, *Encodings compared* | 20 s |
+| 03 | `03_qsvm_vs_svm` | Qiskit | QSVM on CEPC e⁺e⁻→ZH vs classical SVM; kernel bandwidth; AUC vs training size with error bars | Ch. 2 *Family 2: quantum kernels*; Ch. 3 *Classification 2–3* (CEPC); Ch. 4 *Kernel concentration* | 65 s |
+| 04 | `04_variational_classifier` | PennyLane + PyTorch | train a variational quantum classifier; compare with MLP and XGBoost over 3 seeds | Ch. 2 *Family 3: VQC*, *Fourier view*; Ch. 3 *Classification 4* | 15 s |
+| 05 | `05_barren_plateaus` | PennyLane | parameter-shift rule by hand; barren plateaus for global vs local costs | Ch. 2 *Family 3* (parameter shift); Ch. 4 *Barren plateaus*, *pincer* | 40 s |
+| 06 | `06_kernel_concentration` | Qiskit | kernel concentration on real data, and the bandwidth fix | Ch. 4 *Kernel concentration* | 10 s |
+| 07 | `07_literature_stats` | Python | count QML-for-HEP papers on INSPIRE and in the HEPML Living Review | Outlook: *The field in numbers* | 2 s |
+
+\*Measured on an Apple-silicon laptop. Expect 2–3× longer on older machines.
+
+## Suggested plan for the 3-hour session
+
+| Time | Notebooks |
+|---|---|
+| 0:00–0:20 | 00 setup; 01 simulator as a quick warm-up (recap of the earlier QC sessions; rest at home) |
+| 0:20–0:55 | 02 encodings + exercises |
+| 0:55–1:05 | break |
+| 1:05–1:50 | 03 QSVM on CEPC data + exercises |
+| 1:50–2:25 | 04 variational classifier |
+| 2:25–2:50 | 05 barren plateaus |
+| 2:50–3:00 | 06 kernel concentration (demo); wrap-up; 07 to take home |
+
+## Repository layout
+
+```
+notebooks/      the tutorial
+qmlhep/data.py  load_hep(): balanced CEPC sample, features scaled to [0, π]
+data/           cepc_zh_yy.csv.gz (20 000 events, 12 features) + README with provenance
+lit_stats/      INSPIRE / Living Review paper counting (+ cached snapshot for offline use)
+tests/          pytest: data loader, literature stats, and execution of every notebook
+```
+
+Run the tests with `INSPIRE_OFFLINE=1 pytest tests -q` (about 3 minutes).
+
+## Troubleshooting
+
+- **`OMP: Error #15 ... libomp.dylib already initialized`** (macOS): PyTorch was installed with pip on top of conda.
+  Remove the environment and create it again from `environment.yml`. It installs PyTorch from conda-forge.
+- **`ModuleNotFoundError` for a package you know is installed**, or a different version than expected: packages in `~/.local`
+  are shadowing the environment. Run `export PYTHONNOUSERSITE=1`, then recreate the environment.
+- **The notebook uses the wrong Python:** in Jupyter choose *Kernel → Change Kernel → Python 3 (ipykernel)* from the
+  `qml-hep` environment, or start `jupyter lab` from inside the activated environment.
+- **Slow downloads:** see the mirror instructions above.
+
+## Data and credits
+
+- CEPC samples: A. Fadol, Q. Sha, Y. Fang, Z. Li, S. Qian, Y. Xiao, *Application of quantum machine learning in a Higgs
+  physics study at the CEPC*, Int. J. Mod. Phys. A (2023), [arXiv:2209.12788](https://arxiv.org/abs/2209.12788).
+- Earlier version of the QSVM tutorial: [github.com/Abdualazem/Quantum-machine-learning-in-HEP](https://github.com/Abdualazem/Quantum-machine-learning-in-HEP).
+- Key references for each notebook are cited in its first cell and on the slides.

@@ -1,0 +1,56 @@
+import json
+import pytest
+from lit_stats import inspire_stats as st
+
+
+def _rec(cn, date):
+    return {"control_number": cn, "earliest_date": date, "titles": [{"title": "t"}]}
+
+
+def test_yearly_counts():
+    recs = [_rec(1, "2018-01-02"), _rec(2, "2018-05"), _rec(3, "2020")]
+    assert st.yearly_counts(recs) == {2018: 2, 2020: 1}
+
+
+def test_dedup():
+    recs = [_rec(1, "2018-01-02"), _rec(1, "2018-01-02")]
+    assert st.yearly_counts(recs) == {2018: 1}
+
+
+def test_offline_uses_cache(tmp_path, monkeypatch):
+    cache = tmp_path / "c.json"
+    cache.write_text(json.dumps({"query": "q", "records": [_rec(1, "2019")]}))
+    monkeypatch.setenv("INSPIRE_OFFLINE", "1")
+    def boom(*a, **k):
+        raise RuntimeError("network used")
+    monkeypatch.setattr(st.requests, "get", boom)
+    assert st.fetch_records("q", cache=cache) == [_rec(1, "2019")]
+
+
+def test_quantum_share():
+    assert st.quantum_share({2020: 5}, {2020: 50, 2021: 10}) == {2020: 0.1}
+
+
+def test_plot_returns_figure():
+    import matplotlib.figure
+    fig = st.plot_counts({2018: 2, 2019: 5}, share={2018: 0.01, 2019: 0.02})
+    assert isinstance(fig, matplotlib.figure.Figure)
+
+
+def test_is_hep():
+    hep = {"titles": [{"title": "Quantum kernels for jet tagging"}], "abstracts": [{"value": "at the LHC"}]}
+    qbe = {"titles": [{"title": "Quantum Boltzmann equations"}], "abstracts": [{"value": "leptogenesis in the early universe"}]}
+    jetson = {"titles": [{"title": "Quantum neural networks on Jetson boards"}], "abstracts": [{"value": "aircraft engines"}]}
+    assert st.is_hep(hep) and not st.is_hep(qbe) and not st.is_hep(jetson)
+
+
+def test_living_review_counts():
+    tex = r"\item \textbf{Jets}~\cite{A,B} \item \textbf{Quantum Machine Learning}~\cite{B,C}"
+    bib = "@article{A,\n year = \"2019\"}\n@article{B,\n year = {2020}}\n@article{C,\n year = \"2020\"}\n"
+    total, quantum = st.living_review_counts(tex, bib)
+    assert total == {2019: 1, 2020: 2} and quantum == {2020: 2}
+
+
+def test_plot_fills_empty_years():
+    fig = st.plot_counts({2017: 1, 2019: 3})
+    assert len(fig.axes[0].patches) == 3
