@@ -5,13 +5,13 @@
 Companion to the lecture *Quantum Machine Learning for High Energy Physics*. Every idea on the slides has a notebook here.
 Everything runs on a laptop CPU with simulators. No quantum hardware, GPU or cloud account is needed.
 
-## Install (once, ~10 minutes)
+## Install (once, ~10 minutes, before the session)
 
-You need [Miniforge](https://github.com/conda-forge/miniforge) or Anaconda/Miniconda.
+Please install before the session: the hands-on part has no time for downloads. You need [Miniforge](https://github.com/conda-forge/miniforge) or Anaconda/Miniconda.
 
 ```bash
-git clone <this repository>
-cd <repository>
+git clone https://github.com/Abdualazem/QML-Winter-2026-Tutorial.git
+cd QML-Winter-2026-Tutorial
 
 export PYTHONNOUSERSITE=1            # Windows (cmd): set PYTHONNOUSERSITE=1
 conda env create -f environment.yml  # creates the environment "qml-hep"
@@ -47,7 +47,7 @@ $S$ = number of shots.
 | 04 | `04_variational_classifier` | PennyLane + PyTorch | train a variational quantum classifier; compare with an MLP and XGBoost over 3 seeds | 21, 34, 39 | 15 s |
 | 05 | `05_barren_plateaus` | PennyLane | parameter-shift rule by hand; barren plateaus for global and local costs | 21, 26, 27 | 45 s |
 | 06 | `06_kernel_concentration` | Qiskit | kernel concentration on real data, and the bandwidth fix | 25 | 10 s |
-| 07 | `07_literature_stats` | Python | count QML-for-HEP papers on INSPIRE and in the HEPML Living Review | 46 | 2 s |
+| 07 | `07_literature_stats` | Python | count QML-for-HEP papers on INSPIRE and in the HEPML Living Review; which application areas the lecture leaves out | 46 (additional slides) | 2 s |
 
 Abbreviations: CEPC, Circular Electron Positron Collider; QSVM and SVM, (quantum) support vector machine;
 AUC, area under the ROC (receiver operating characteristic) curve; MLP, multilayer perceptron; QML, quantum machine
@@ -58,24 +58,31 @@ in the comments.
 
 \*Measured on an Apple-silicon laptop. Expect 2–3× longer on older machines.
 
-## Suggested plan for the 3-hour session
+## Plan for the session
 
-| Time | Notebooks |
+The session is three hours: the lecture takes about 75 minutes, then questions and a break, then 75 minutes of
+notebooks. Notebooks 01 and 07, and the exercises you do not reach, are for after the session; every exercise has a
+solution.
+
+| Time | What |
 |---|---|
-| 0:00–0:20 | 00 setup; 01 simulator as a quick warm-up (recap of the earlier QC sessions; rest at home) |
-| 0:20–0:55 | 02 encodings + exercises |
-| 0:55–1:05 | break |
-| 1:05–1:50 | 03 QSVM on CEPC data + exercises |
-| 1:50–2:25 | 04 variational classifier |
-| 2:25–2:50 | 05 barren plateaus |
-| 2:50–3:00 | 06 kernel concentration (demo); wrap-up; 07 to take home |
+| 0:00–1:15 | lecture (slides 1–44) |
+| 1:15–1:30 | questions, break |
+| 1:30–1:35 | 00 setup check (the installation is done before the session) |
+| 1:35–1:55 | 02 encodings |
+| 1:55–2:15 | 03 QSVM against a classical SVM on CEPC events |
+| 2:15–2:30 | 04 variational classifier against an MLP and XGBoost |
+| 2:30–2:40 | 05 barren plateaus |
+| 2:40–2:45 | 06 kernel concentration (demo) |
+| 2:45–3:00 | wrap-up and questions |
 
 ## Repository layout
 
 ```
 notebooks/      the tutorial
 qmlhep/data.py  load_hep(): balanced CEPC sample, features scaled to [0, π]
-data/           cepc_zh_yy.csv.gz (20 000 events, 12 features) + README with provenance
+data/           cepc_zh_yy.csv.gz (20 000 events, 12 features) + README with provenance and citation
+LICENSE         MIT
 lit_stats/      INSPIRE / Living Review paper counting (+ cached snapshot for offline use)
 tests/          pytest: data loader, literature stats, and execution of every notebook
 ```
@@ -98,3 +105,8 @@ Run the tests with `INSPIRE_OFFLINE=1 pytest tests -q` (about 3 minutes).
   physics study at the CEPC*, Int. J. Mod. Phys. A 39 (2024) 2450007, [arXiv:2209.12788](https://arxiv.org/abs/2209.12788).
 - Earlier version of the QSVM tutorial: [github.com/Abdualazem/Quantum-machine-learning-in-HEP](https://github.com/Abdualazem/Quantum-machine-learning-in-HEP).
 - Key references for each notebook are cited in its first cell and on the slides.
+
+## Licence
+
+The code and notebooks are under the MIT licence (`LICENSE`). The CEPC samples in `data/` are public and free to use;
+if you use them, please cite Fadol et al., Int. J. Mod. Phys. A 39 (2024) 2450007 (see `data/README.md`).

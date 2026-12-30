@@ -7,6 +7,9 @@ Two independent sources:
 1. INSPIRE-HEP: every record with a QML phrase ("quantum machine learning", "quantum kernel", ...) in the title or
    abstract, kept only if the title/abstract also has a HEP context term ("LHC", "collider", "jet", "Higgs", ...).
    The HEP filter runs locally (word-boundary regex), so it can be inspected and tested.
+   INSPIRE matches a phrase word for word, so plural forms are listed as separate phrases.
+   A second query (`SIM_QUERY`) collects quantum computing for HEP beyond ML (quantum simulation, quantum algorithms),
+   with the same HEP filter; it is reported separately, not added to the QML count.
 2. HEPML Living Review (community-curated list of ML-in-HEP papers): the "Quantum Machine Learning" section vs all
    entries, which gives the quantum share of HEP ML.
 """
@@ -22,8 +25,11 @@ from pathlib import Path
 
 import requests
 
+from . import areas
+
 HERE = Path(__file__).resolve().parent
 CACHE = HERE / "cache" / "inspire_records.json"
+SIM_CACHE = HERE / "cache" / "inspire_sim_records.json"
 LR_CACHE = HERE / "cache" / "living_review_counts.json"
 API = "https://inspirehep.net/api/literature"
 FIELDS = "control_number,titles,earliest_date,arxiv_eprints,citation_count,abstracts"
@@ -35,17 +41,71 @@ QML_PHRASES = [
     "quantum convolutional", "quantum autoencoder", "quantum transformer", "hybrid quantum-classical",
     "quantum classifier", "quantum vision transformer", "quantum self-attention", "quantum adversarial",
     "quantum gan", "quantum reservoir", "quantum clustering",
+    # plural forms (INSPIRE does not match "network" to "networks")
+    "quantum kernels", "variational quantum classifiers", "quantum neural networks", "quantum autoencoders",
+    "quantum transformers", "quantum classifiers", "quantum vision transformers", "quantum gans",
+    # more QML methods
+    "parameterized quantum circuit", "parameterized quantum circuits", "parametrized quantum circuit",
+    "parametrized quantum circuits", "variational quantum circuit", "variational quantum circuits",
+    "quantum boltzmann machine", "quantum boltzmann machines", "quantum circuit born machine", "born machine",
+    "quantum reinforcement learning", "quantum federated learning", "quantum-enhanced machine learning",
+    "quantum recurrent", "quantum long short-term memory", "quantum perceptron", "quantum extreme learning",
+    "quantum annealer", "quantum annealers", "qsvm", "qgan",
+]
+SIM_PHRASES = [
+    "quantum simulation", "quantum simulations", "quantum simulator", "quantum simulators", "quantum computer",
+    "quantum computers", "quantum algorithm", "quantum algorithms", "variational quantum eigensolver",
 ]
 HEP_CONTEXT = [
-    "high energy physics", "high-energy physics", "particle physics", "collider", "colliders", "LHC", "HL-LHC",
-    "Higgs", "calorimeter", "calorimeters", "jet", "jets", "track reconstruction", "particle tracking",
-    "charged particle", "charged particles", "CEPC", "Belle", "LHCb", "ATLAS", "CMS", "TrackML", "proton collision",
+    "high energy physics", "high-energy physics", "particle physics", "collider", "colliders",
+    "calorimeter", "calorimeters", "jet", "jets", "track reconstruction", "particle tracking",
+    "charged particle", "charged particles", "proton collision",
     "proton collisions", "top quark", "B meson", "LUXE", "parton shower", "muon collider", "event classification",
-    "hadronic", "LArTPC", "particle physics experiments",
+    "hadronic", "particle physics experiments",
+    # areas the first version missed
+    "neutrino", "neutrinos", "dark matter", "axion", "axions", "lattice gauge", "gauge theory", "gauge theories",
+    "lattice QCD", "quantum chromodynamics", "Schwinger model", "parton distribution", "parton distributions",
+    "scattering amplitude", "scattering amplitudes", "gluon", "gluons", "hadron",
+    "hadrons", "particle accelerator", "particle accelerators", "accelerator physics", "beam dynamics",
+    "gravitational wave", "gravitational waves", "cosmic ray", "cosmic rays", "nuclear physics",
+    "IceCube", "event generator", "event generators",
 ]
+# matched with their case: "Atlas", "QUARK" (a benchmark framework) and "standard model" (in statistics) are not HEP
+HEP_CONTEXT_CASE = ["LHC", "HL-LHC", "ATLAS", "CMS", "LHCb", "CEPC", "Belle", "TrackML", "LArTPC", "DUNE", "QCD",
+                    "Standard Model", "quark", "quarks", "Higgs"]
 _HEP_RE = re.compile(r"\b(" + "|".join(re.escape(t) for t in HEP_CONTEXT) + r")\b", re.I)
+_HEP_CASE_RE = re.compile(r"\b(" + "|".join(re.escape(t) for t in HEP_CONTEXT_CASE) + r")\b")
 
-QUERY = [f't "{p}" or abstracts.value:"{p}"' for p in QML_PHRASES]
+# A QML phrase alone is not enough when the paper simulates physics on a quantum computer (lattice gauge theory with
+# a "variational quantum circuit", neutrino oscillations with a "hybrid quantum-classical" algorithm, ...).
+# Such records count as QML only if they also use machine-learning words; otherwise they belong to the SIM count.
+SIM_TOPICS = ["lattice gauge", "gauge theory", "gauge theories", "Schwinger model", "lattice QCD", "string breaking",
+              "real-time dynamics", "Hamiltonian simulation", "neutrino oscillations", "collective neutrino",
+              "ground state", "ground states", "eigensolver", "VQE", "nuclear structure", "quantum field theory",
+              "quantum field theories", "time evolution", "spectrum", "amplitudes",
+              "scattering processes"]
+ML_WORDS = ["machine learning", "learning", "learned", "learn", "classification", "classifier", "classifiers",
+            "classify", "neural", "training", "trained", "generative", "kernel", "kernels", "regression", "surrogate",
+            "autoencoder", "reinforcement", "supervised", "unsupervised", "clustering", "anomaly", "tagging"]
+_SIM_RE = re.compile(r"\b(" + "|".join(re.escape(t) for t in SIM_TOPICS) + r")\b", re.I)
+# The SIM query also needs words about quantum hardware or circuits: "quantum simulation" also names classical
+# calculations of quantum systems (nuclear pasta, many-body codes), which are not quantum computing.
+QC_WORDS = ["quantum computer", "quantum computers", "quantum computing", "quantum computation", "quantum processor",
+            "quantum processors", "qubit", "qubits", "qudit", "qudits", "quantum circuit", "quantum circuits",
+            "quantum device", "quantum devices", "quantum hardware", "quantum algorithm", "quantum algorithms",
+            "trapped ion", "trapped ions", "trapped-ion", "Rydberg", "superconducting quantum", "quantum annealer",
+            "variational quantum", "NISQ", "fault-tolerant", "digital quantum", "analog quantum", "quantum simulator",
+            "quantum simulators"]
+_QC_RE = re.compile(r"\b(" + "|".join(re.escape(t) for t in QC_WORDS) + r")\b", re.I)
+_ML_RE = re.compile(r"\b(" + "|".join(re.escape(t) for t in ML_WORDS) + r")\b", re.I)
+
+def phrase_query(p: str) -> str:
+    """INSPIRE query for a phrase in the title or the abstract."""
+    return f't "{p}" or abstracts.value:"{p}"'
+
+
+QUERY = [phrase_query(p) for p in QML_PHRASES]
+SIM_QUERY = [phrase_query(p) for p in SIM_PHRASES]
 
 
 def _offline(flag: bool | None) -> bool:
@@ -74,15 +134,33 @@ def _fetch_one(query: str) -> list[dict]:
 
 
 def is_hep(rec: dict) -> bool:
-    """True if the title or abstract contains a HEP context term (word boundaries, case-insensitive)."""
-    text = " ".join(t.get("title", "") for t in rec.get("titles", []))
-    text += " " + " ".join(a.get("value", "") for a in rec.get("abstracts", []))
-    return bool(_HEP_RE.search(text))
+    """True if the title or abstract contains a HEP context term (word boundaries; `HEP_CONTEXT_CASE` with its case)."""
+    text = areas.record_text(rec)
+    return bool(_HEP_RE.search(text) or _HEP_CASE_RE.search(text))
 
 
-def fetch_records(query: str | list[str] = QUERY, cache: Path = CACHE, offline: bool | None = None) -> list[dict]:
-    """INSPIRE records for `query` (string or list; merged by control_number), HEP-filtered with `is_hep`.
-    Offline: read `cache` only."""
+def is_ml(rec: dict) -> bool:
+    """False for a physics simulation on a quantum computer that uses no machine-learning words."""
+    text = areas.record_text(rec)
+    return bool(_ML_RE.search(text)) or not _SIM_RE.search(text)
+
+
+def is_qc(rec: dict) -> bool:
+    """True if the title or abstract talks about quantum hardware, qubits or quantum circuits."""
+    return bool(_QC_RE.search(areas.record_text(rec)))
+
+
+def select(records: list[dict], keep=None) -> list[dict]:
+    """Keep HEP records (`is_hep`) for which `keep(record)` is also true (no extra test if `keep` is None)."""
+    return [r for r in records if is_hep(r) and (keep is None or keep(r))]
+
+
+def fetch_records(query: str | list[str] = QUERY, cache: Path = CACHE, offline: bool | None = None,
+                  full_out: Path | None = None, keep="default") -> list[dict]:
+    """INSPIRE records for `query` (string or list; merged by control_number), HEP-filtered with `is_hep` and tagged
+    with application areas (`areas.tag`). `keep` is an extra test (see `select`); by default it is `is_ml` for the QML
+    query `QUERY`, which drops physics simulations without machine learning, and None for any other query. The cache keeps no abstracts; `full_out`, if given, gets the
+    kept records with their abstracts. Offline: read `cache` only."""
     if _offline(offline):
         return json.loads(Path(cache).read_text())["records"]
     queries = [query] if isinstance(query, str) else query
@@ -90,11 +168,22 @@ def fetch_records(query: str | list[str] = QUERY, cache: Path = CACHE, offline: 
     for q in queries:
         for rec in _fetch_one(q):
             merged.setdefault(rec["control_number"], rec)
-    out = [{k: v for k, v in rec.items() if k != "abstracts"} for rec in merged.values() if is_hep(rec)]
+    if keep == "default":
+        keep = is_ml if queries == QUERY else None
+    kept = select(list(merged.values()), keep)
+    if full_out is not None:
+        Path(full_out).write_text(json.dumps(kept, indent=0))
+    out = [{**{k: v for k, v in rec.items() if k != "abstracts"}, "areas": areas.tag(rec)} for rec in kept]
     Path(cache).parent.mkdir(parents=True, exist_ok=True)
     Path(cache).write_text(json.dumps({"query": queries, "hep_context": HEP_CONTEXT, "date": date.today().isoformat(),
                                        "n_raw": len(merged), "records": out}, indent=0))
     return out
+
+
+def fetch_sim_records(offline: bool | None = None, full_out: Path | None = None) -> list[dict]:
+    """Quantum computing for HEP beyond ML: records of `SIM_QUERY` that pass `is_hep` and `is_qc` (cache: `SIM_CACHE`).
+    Records also in the QML count are kept here; remove them with their control numbers to avoid counting twice."""
+    return fetch_records(SIM_QUERY, cache=SIM_CACHE, offline=offline, full_out=full_out, keep=is_qc)
 
 
 def yearly_counts(records: list[dict]) -> dict[int, int]:

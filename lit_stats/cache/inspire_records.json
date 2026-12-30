@@ -18,7 +18,36 @@
 "t \"quantum adversarial\" or abstracts.value:\"quantum adversarial\"",
 "t \"quantum gan\" or abstracts.value:\"quantum gan\"",
 "t \"quantum reservoir\" or abstracts.value:\"quantum reservoir\"",
-"t \"quantum clustering\" or abstracts.value:\"quantum clustering\""
+"t \"quantum clustering\" or abstracts.value:\"quantum clustering\"",
+"t \"quantum kernels\" or abstracts.value:\"quantum kernels\"",
+"t \"variational quantum classifiers\" or abstracts.value:\"variational quantum classifiers\"",
+"t \"quantum neural networks\" or abstracts.value:\"quantum neural networks\"",
+"t \"quantum autoencoders\" or abstracts.value:\"quantum autoencoders\"",
+"t \"quantum transformers\" or abstracts.value:\"quantum transformers\"",
+"t \"quantum classifiers\" or abstracts.value:\"quantum classifiers\"",
+"t \"quantum vision transformers\" or abstracts.value:\"quantum vision transformers\"",
+"t \"quantum gans\" or abstracts.value:\"quantum gans\"",
+"t \"parameterized quantum circuit\" or abstracts.value:\"parameterized quantum circuit\"",
+"t \"parameterized quantum circuits\" or abstracts.value:\"parameterized quantum circuits\"",
+"t \"parametrized quantum circuit\" or abstracts.value:\"parametrized quantum circuit\"",
+"t \"parametrized quantum circuits\" or abstracts.value:\"parametrized quantum circuits\"",
+"t \"variational quantum circuit\" or abstracts.value:\"variational quantum circuit\"",
+"t \"variational quantum circuits\" or abstracts.value:\"variational quantum circuits\"",
+"t \"quantum boltzmann machine\" or abstracts.value:\"quantum boltzmann machine\"",
+"t \"quantum boltzmann machines\" or abstracts.value:\"quantum boltzmann machines\"",
+"t \"quantum circuit born machine\" or abstracts.value:\"quantum circuit born machine\"",
+"t \"born machine\" or abstracts.value:\"born machine\"",
+"t \"quantum reinforcement learning\" or abstracts.value:\"quantum reinforcement learning\"",
+"t \"quantum federated learning\" or abstracts.value:\"quantum federated learning\"",
+"t \"quantum-enhanced machine learning\" or abstracts.value:\"quantum-enhanced machine learning\"",
+"t \"quantum recurrent\" or abstracts.value:\"quantum recurrent\"",
+"t \"quantum long short-term memory\" or abstracts.value:\"quantum long short-term memory\"",
+"t \"quantum perceptron\" or abstracts.value:\"quantum perceptron\"",
+"t \"quantum extreme learning\" or abstracts.value:\"quantum extreme learning\"",
+"t \"quantum annealer\" or abstracts.value:\"quantum annealer\"",
+"t \"quantum annealers\" or abstracts.value:\"quantum annealers\"",
+"t \"qsvm\" or abstracts.value:\"qsvm\"",
+"t \"qgan\" or abstracts.value:\"qgan\""
 ],
 "hep_context": [
 "high energy physics",
@@ -26,9 +55,6 @@
 "particle physics",
 "collider",
 "colliders",
-"LHC",
-"HL-LHC",
-"Higgs",
 "calorimeter",
 "calorimeters",
 "jet",
@@ -37,12 +63,6 @@
 "particle tracking",
 "charged particle",
 "charged particles",
-"CEPC",
-"Belle",
-"LHCb",
-"ATLAS",
-"CMS",
-"TrackML",
 "proton collision",
 "proton collisions",
 "top quark",
@@ -52,14 +72,99 @@
 "muon collider",
 "event classification",
 "hadronic",
+"particle physics experiments",
+"neutrino",
+"neutrinos",
+"dark matter",
+"axion",
+"axions",
+"lattice gauge",
+"gauge theory",
+"gauge theories",
+"lattice QCD",
+"quantum chromodynamics",
+"Schwinger model",
+"parton distribution",
+"parton distributions",
+"scattering amplitude",
+"scattering amplitudes",
+"gluon",
+"gluons",
+"hadron",
+"hadrons",
+"particle accelerator",
+"particle accelerators",
+"accelerator physics",
+"beam dynamics",
+"gravitational wave",
+"gravitational waves",
+"cosmic ray",
+"cosmic rays",
+"nuclear physics",
+"IceCube",
+"event generator",
+"event generators",
+"LHC",
+"HL-LHC",
+"ATLAS",
+"CMS",
+"LHCb",
+"CEPC",
+"Belle",
+"TrackML",
 "LArTPC",
-"particle physics experiments"
+"DUNE",
+"QCD",
+"Standard Model",
+"quark",
+"quarks",
+"Higgs"
 ],
-"date": "2026-11-26",
-"n_raw": 9263,
+"date": "2026-12-30",
+"n_raw": 11554,
 "records": [
 {
 "citation_count": 0,
+"control_number": 3245585,
+"titles": [
+{
+"source": "arXiv",
+"title": "Jet tagging with a single qubit"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"hep-ph",
+"cs.LG",
+"hep-ex",
+"quant-ph"
+],
+"value": "2612.29617"
+}
+],
+"earliest_date": "2026-12-17",
+"areas": [
+"flavour and jet tagging"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3234859,
+"titles": [
+{
+"source": "Springer",
+"title": "Quantum machine learning meets polytropic cosmology"
+}
+],
+"earliest_date": "2026-11-25",
+"areas": [
+"dark matter and axions",
+"astroparticle, cosmology, gravitational waves"
+]
+},
+{
+"citation_count": 1,
 "control_number": 3228119,
 "titles": [
 {
@@ -75,7 +180,33 @@
 "value": "2611.16607"
 }
 ],
-"earliest_date": "2026-11-12"
+"earliest_date": "2026-11-12",
+"areas": []
+},
+{
+"citation_count": 1,
+"control_number": 3220494,
+"titles": [
+{
+"source": "arXiv",
+"title": "Benchmarking Quantum Neural Networks Developed for MBHB Coalescence in the Context of LISA Space Mission"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"astro-ph.CO",
+"astro-ph.IM",
+"gr-qc",
+"physics.data-an"
+],
+"value": "2610.39980"
+}
+],
+"earliest_date": "2026-10-29",
+"areas": [
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 0,
@@ -94,7 +225,11 @@
 "value": "2610.22504"
 }
 ],
-"earliest_date": "2026-10-15"
+"earliest_date": "2026-10-15",
+"areas": [
+"event classification",
+"scattering, parton showers and event generators"
+]
 },
 {
 "citation_count": 0,
@@ -113,7 +248,10 @@
 "value": "2610.14533"
 }
 ],
-"earliest_date": "2026-10-10"
+"earliest_date": "2026-10-10",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 0,
@@ -124,10 +262,13 @@
 "title": "Anomaly Detection in High-Energy Particle Collisions using Quantum Machine Learning"
 }
 ],
-"earliest_date": "2026-09-16"
+"earliest_date": "2026-09-16",
+"areas": [
+"anomaly detection"
+]
 },
 {
-"citation_count": 2,
+"citation_count": 4,
 "control_number": 3200140,
 "titles": [
 {
@@ -139,16 +280,21 @@
 {
 "categories": [
 "hep-ph",
+"cs.LG",
 "hep-ex",
 "quant-ph"
 ],
 "value": "2609.04367"
 }
 ],
-"earliest_date": "2026-09-03"
+"earliest_date": "2026-09-03",
+"areas": [
+"flavour and jet tagging",
+"nuclear physics"
+]
 },
 {
-"citation_count": 0,
+"citation_count": 1,
 "control_number": 3197319,
 "titles": [
 {
@@ -168,10 +314,11 @@
 "value": "2608.28084"
 }
 ],
-"earliest_date": "2026-08-28"
+"earliest_date": "2026-08-28",
+"areas": []
 },
 {
-"citation_count": 0,
+"citation_count": 1,
 "control_number": 3196718,
 "titles": [
 {
@@ -189,7 +336,10 @@
 "value": "2608.26224"
 }
 ],
-"earliest_date": "2026-08-26"
+"earliest_date": "2026-08-26",
+"areas": [
+"trigger, calibration and reconstruction"
+]
 },
 {
 "citation_count": 0,
@@ -210,7 +360,12 @@
 "value": "2608.11330"
 }
 ],
-"earliest_date": "2026-08-11"
+"earliest_date": "2026-08-11",
+"areas": [
+"event classification",
+"anomaly detection",
+"trigger, calibration and reconstruction"
+]
 },
 {
 "citation_count": 1,
@@ -231,10 +386,29 @@
 "value": "2607.20302"
 }
 ],
-"earliest_date": "2026-07-22"
+"earliest_date": "2026-07-22",
+"areas": [
+"anomaly detection",
+"accelerators and beams",
+"trigger, calibration and reconstruction"
+]
 },
 {
-"citation_count": 4,
+"citation_count": 0,
+"control_number": 3179138,
+"titles": [
+{
+"source": "Elsevier B.V.",
+"title": "Magnitude-dependent quantum advantage in Forbush decrease detection: A quantum kernel SVM benchmark"
+}
+],
+"earliest_date": "2026-06-30",
+"areas": [
+"astroparticle, cosmology, gravitational waves"
+]
+},
+{
+"citation_count": 8,
 "control_number": 3174068,
 "titles": [
 {
@@ -251,10 +425,13 @@
 "value": "2606.28236"
 }
 ],
-"earliest_date": "2026-06-26"
+"earliest_date": "2026-06-26",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
-"citation_count": 0,
+"citation_count": 1,
 "control_number": 3171565,
 "arxiv_eprints": [
 {
@@ -274,7 +451,8 @@
 "title": "Application of Deep Learning to Jet Charge Discrimination"
 }
 ],
-"earliest_date": "2026-06-23"
+"earliest_date": "2026-06-23",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -295,7 +473,8 @@
 "value": "2606.10150"
 }
 ],
-"earliest_date": "2026-06-08"
+"earliest_date": "2026-06-08",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -306,7 +485,11 @@
 "title": "QAGO: evolving quantumness through genetic optimization of quantum circuits"
 }
 ],
-"earliest_date": "2026-05-26"
+"earliest_date": "2026-05-26",
+"areas": [
+"event classification",
+"reviews and roadmaps"
+]
 },
 {
 "citation_count": 0,
@@ -327,10 +510,13 @@
 "value": "2604.15775"
 }
 ],
-"earliest_date": "2026-04-17"
+"earliest_date": "2026-04-17",
+"areas": [
+"event classification"
+]
 },
 {
-"citation_count": 3,
+"citation_count": 5,
 "control_number": 3147469,
 "titles": [
 {
@@ -352,7 +538,11 @@
 "value": "2604.18613"
 }
 ],
-"earliest_date": "2026-04-15"
+"earliest_date": "2026-04-15",
+"areas": [
+"scattering, parton showers and event generators",
+"trigger, calibration and reconstruction"
+]
 },
 {
 "citation_count": 0,
@@ -367,7 +557,10 @@
 "title": "Quantum Graph Neural Networks and Sn-based Quantum Inference for particle tracking in High-Energy Physics"
 }
 ],
-"earliest_date": "2026-04-09"
+"earliest_date": "2026-04-09",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 1,
@@ -387,7 +580,11 @@
 "value": "2604.05986"
 }
 ],
-"earliest_date": "2026-04-07"
+"earliest_date": "2026-04-07",
+"areas": [
+"scattering, parton showers and event generators",
+"quantum data and learning quantum systems"
+]
 },
 {
 "citation_count": 0,
@@ -398,10 +595,14 @@
 "title": "Resolving Bottlenecks in Quantum Machine Learning: Encoding Theory and Data Augmentation"
 }
 ],
-"earliest_date": "2026-04-06"
+"earliest_date": "2026-04-06",
+"areas": [
+"detector simulation (generative)",
+"quantum data and learning quantum systems"
+]
 },
 {
-"citation_count": 3,
+"citation_count": 4,
 "control_number": 3136138,
 "titles": [
 {
@@ -419,7 +620,11 @@
 "value": "2603.26604"
 }
 ],
-"earliest_date": "2026-03-27"
+"earliest_date": "2026-03-27",
+"areas": [
+"anomaly detection",
+"trigger, calibration and reconstruction"
+]
 },
 {
 "citation_count": 0,
@@ -441,7 +646,11 @@
 "value": "2603.11968"
 }
 ],
-"earliest_date": "2026-03-12"
+"earliest_date": "2026-03-12",
+"areas": [
+"jet clustering",
+"scattering, parton showers and event generators"
+]
 },
 {
 "citation_count": 1,
@@ -462,7 +671,10 @@
 "value": "2603.08667"
 }
 ],
-"earliest_date": "2026-03-09"
+"earliest_date": "2026-03-09",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 0,
@@ -482,10 +694,13 @@
 "value": "2602.17563"
 }
 ],
-"earliest_date": "2026-02-19"
+"earliest_date": "2026-02-19",
+"areas": [
+"flavour and jet tagging"
+]
 },
 {
-"citation_count": 1,
+"citation_count": 2,
 "control_number": 3109232,
 "arxiv_eprints": [
 {
@@ -508,7 +723,10 @@
 "title": "Quantum Qualifiers for Neural Network Model Selection in Hadronic Physics"
 }
 ],
-"earliest_date": "2026-01-19"
+"earliest_date": "2026-01-19",
+"areas": [
+"scattering, parton showers and event generators"
+]
 },
 {
 "citation_count": 1,
@@ -529,7 +747,25 @@
 "value": "2601.11937"
 }
 ],
-"earliest_date": "2026-01-17"
+"earliest_date": "2026-01-17",
+"areas": [
+"event classification",
+"anomaly detection"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3108790,
+"titles": [
+{
+"source": "IOP",
+"title": "A symmetry-aware equivariant quantum clustering approach for enhanced unsupervised learning"
+}
+],
+"earliest_date": "2026-01-15",
+"areas": [
+"flavour and jet tagging"
+]
 },
 {
 "citation_count": 2,
@@ -540,7 +776,11 @@
 "title": "Quantum complete graph self-attention network for particle flow classification"
 }
 ],
-"earliest_date": "2026-01-12"
+"earliest_date": "2026-01-12",
+"areas": [
+"jet images and transformers",
+"nuclear physics"
+]
 },
 {
 "citation_count": 2,
@@ -565,18 +805,11 @@
 "value": "2601.00722"
 }
 ],
-"earliest_date": "2026-01-02"
-},
-{
-"citation_count": 0,
-"control_number": 3131917,
-"titles": [
-{
-"source": "Taru Publications",
-"title": "Quantum machine learning : Developing hybrid quantum-classical algorithms for enhanced computational power"
-}
-],
-"earliest_date": "2026"
+"earliest_date": "2026-01-02",
+"areas": [
+"jet clustering",
+"scattering, parton showers and event generators"
+]
 },
 {
 "citation_count": 0,
@@ -587,7 +820,8 @@
 "title": "Reconstructing Particle Decay Trees with Quantum Graph Neural Networks in High Energy Physics"
 }
 ],
-"earliest_date": "2026"
+"earliest_date": "2026",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -598,7 +832,25 @@
 "title": "Quantum Convolutional Neural Networks for Jet Images Classification"
 }
 ],
-"earliest_date": "2026"
+"earliest_date": "2026",
+"areas": [
+"event classification",
+"jet images and transformers"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3221346,
+"titles": [
+{
+"source": "Munich, Tech. U.",
+"title": "Algorithms and computational complexity in quantum simulation and quantum machine learning"
+}
+],
+"earliest_date": "2026",
+"areas": [
+"lattice gauge theory and QFT dynamics"
+]
 },
 {
 "citation_count": 1,
@@ -609,7 +861,34 @@
 "title": "On the integration of quantum machine learning into hybrid frameworks for high energy particle physics"
 }
 ],
-"earliest_date": "2025-12-22"
+"earliest_date": "2025-12-22",
+"areas": []
+},
+{
+"citation_count": 1,
+"control_number": 3094731,
+"titles": [
+{
+"source": "APS",
+"title": "Quantum-inspired Bayesian probability algorithm for nuclear mass predictions"
+},
+{
+"source": "arXiv",
+"title": "Quantum-inspired Bayesian probability algorithm for nuclear mass predictions"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"nucl-th"
+],
+"value": "2512.18762"
+}
+],
+"earliest_date": "2025-12-21",
+"areas": [
+"nuclear physics"
+]
 },
 {
 "citation_count": 1,
@@ -620,7 +899,33 @@
 "title": "A quantum machine learning-based predictive analysis of CERN collision events"
 }
 ],
-"earliest_date": "2025-12-12"
+"earliest_date": "2025-12-12",
+"areas": []
+},
+{
+"citation_count": 0,
+"control_number": 3091038,
+"titles": [
+{
+"source": "arXiv",
+"title": "Pulse Shape Discrimination for Germanium Detectors using Variational Quantum Circuits"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"physics.ins-det",
+"hep-ex",
+"nucl-ex"
+],
+"value": "2512.08603"
+}
+],
+"earliest_date": "2025-12-09",
+"areas": [
+"event classification",
+"dark matter and axions"
+]
 },
 {
 "citation_count": 3,
@@ -645,7 +950,10 @@
 "title": "Learning Reduced Representations for Quantum Classifiers"
 }
 ],
-"earliest_date": "2025-12-01"
+"earliest_date": "2025-12-01",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 1,
@@ -669,7 +977,10 @@
 "title": "From Qubits to Couplings: A Hybrid Quantum Machine Learning Framework for LHC Physics"
 }
 ],
-"earliest_date": "2025-11-19"
+"earliest_date": "2025-11-19",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 1,
@@ -688,7 +999,10 @@
 "value": "2510.14001"
 }
 ],
-"earliest_date": "2025-10-15"
+"earliest_date": "2025-10-15",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 0,
@@ -703,7 +1017,10 @@
 "title": "Quantum machine learning for particle physics"
 }
 ],
-"earliest_date": "2025-10-14"
+"earliest_date": "2025-10-14",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 2,
@@ -726,7 +1043,10 @@
 "value": "2509.24044"
 }
 ],
-"earliest_date": "2025-09-28"
+"earliest_date": "2025-09-28",
+"areas": [
+"reviews and roadmaps"
+]
 },
 {
 "citation_count": 16,
@@ -749,7 +1069,10 @@
 "title": "Fourier Fingerprints of Ansatzes in Quantum Machine Learning"
 }
 ],
-"earliest_date": "2025-08-28"
+"earliest_date": "2025-08-28",
+"areas": [
+"jet clustering"
+]
 },
 {
 "citation_count": 0,
@@ -763,7 +1086,22 @@
 "title": "CLASSICAL AND QUANTUM MACHINE LEARNING APPLICATIONS IN ASTROPHYSICS AND HIGH ENERGY PHYSICS"
 }
 ],
-"earliest_date": "2025-08"
+"earliest_date": "2025-08",
+"areas": [
+"astroparticle, cosmology, gravitational waves"
+]
+},
+{
+"citation_count": 4,
+"control_number": 2947922,
+"titles": [
+{
+"source": "Springer",
+"title": "Quantum infidelity codistillation for fast and accurate distributed quantum machine learning"
+}
+],
+"earliest_date": "2025-07-14",
+"areas": []
 },
 {
 "citation_count": 2,
@@ -788,7 +1126,8 @@
 "value": "2507.08623"
 }
 ],
-"earliest_date": "2025-07-11"
+"earliest_date": "2025-07-11",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -799,7 +1138,10 @@
 "title": "Classical and Quantum Machine Learning for Anomaly Detection at the CMS Experiment and Beyond"
 }
 ],
-"earliest_date": "2025-07-11"
+"earliest_date": "2025-07-11",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 0,
@@ -824,7 +1166,12 @@
 "value": "2506.16530"
 }
 ],
-"earliest_date": "2025-06-19"
+"earliest_date": "2025-06-19",
+"areas": [
+"event classification",
+"neutrino physics",
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 1,
@@ -835,7 +1182,36 @@
 "title": "Quantum machine learning with near and future term quantum computers"
 }
 ],
-"earliest_date": "2025-06-16"
+"earliest_date": "2025-06-16",
+"areas": [
+"detector simulation (generative)"
+]
+},
+{
+"citation_count": 4,
+"control_number": 2931678,
+"arxiv_eprints": [
+{
+"categories": [
+"hep-lat"
+],
+"value": "2506.06662"
+}
+],
+"titles": [
+{
+"source": "Springer",
+"title": "Application of quantum machine learning using variational quantum classifier in accelerator physics"
+},
+{
+"source": "arXiv",
+"title": "Application of quantum machine learning using variational quantum classifier in accelerator physics"
+}
+],
+"earliest_date": "2025-06-07",
+"areas": [
+"accelerators and beams"
+]
 },
 {
 "citation_count": 8,
@@ -863,7 +1239,10 @@
 "title": "Tensor Network for Anomaly Detection in the Latent Space of Proton Collision Events at the LHC"
 }
 ],
-"earliest_date": "2025-05-30"
+"earliest_date": "2025-05-30",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 0,
@@ -874,18 +1253,10 @@
 "title": "Quantum Complete Graph Neural Network in the Jet Discrimination of High-Energy Physics and Discussion on its Quantum Advantage"
 }
 ],
-"earliest_date": "2025-05"
-},
-{
-"citation_count": 0,
-"control_number": 3078898,
-"titles": [
-{
-"source": "IEEE",
-"title": "Quantum-Driven Vector Fusion Networks for Accelerating Early Cancer Detection with Machine Learning"
-}
-],
-"earliest_date": "2025-04-10"
+"earliest_date": "2025-05",
+"areas": [
+"flavour and jet tagging"
+]
 },
 {
 "citation_count": 0,
@@ -910,10 +1281,13 @@
 "value": "2503.12655"
 }
 ],
-"earliest_date": "2025-03-16"
+"earliest_date": "2025-03-16",
+"areas": [
+"neutrino physics"
+]
 },
 {
-"citation_count": 17,
+"citation_count": 19,
 "control_number": 2893793,
 "arxiv_eprints": [
 {
@@ -935,7 +1309,54 @@
 "title": "1 Particle - 1 Qubit: Particle Physics Data Encoding for Quantum Machine Learning"
 }
 ],
-"earliest_date": "2025-02-24"
+"earliest_date": "2025-02-24",
+"areas": [
+"event classification",
+"anomaly detection",
+"quantum data and learning quantum systems"
+]
+},
+{
+"citation_count": 4,
+"control_number": 2894477,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph"
+],
+"value": "2502.17778"
+}
+],
+"titles": [
+{
+"source": "Association for Computing Machinery",
+"title": "STQS: A Unified System Architecture for Spatial Temporal Quantum Sensing"
+},
+{
+"source": "arXiv",
+"title": "STQS: A Unified System Architecture for Spatial Temporal Quantum Sensing"
+}
+],
+"earliest_date": "2025-02-24",
+"areas": [
+"dark matter and axions"
+]
+},
+{
+"citation_count": 4,
+"control_number": 2878553,
+"titles": [
+{
+"source": "Springer",
+"title": "Quantum variational rewinding for gravitational wave detection"
+}
+],
+"earliest_date": "2025-02-08",
+"areas": [
+"event classification",
+"anomaly detection",
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 0,
@@ -959,7 +1380,8 @@
 "value": "2501.14185"
 }
 ],
-"earliest_date": "2025-01-23"
+"earliest_date": "2025-01-23",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -970,7 +1392,10 @@
 "title": "Measurement of the $c\\bar{c}$ charge asymmetry with the LHCb detector and Quantum Machine Learning methods"
 }
 ],
-"earliest_date": "2025"
+"earliest_date": "2025",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 0,
@@ -981,7 +1406,11 @@
 "title": "Quantum Machines Learning from Elementary Particles"
 }
 ],
-"earliest_date": "2025"
+"earliest_date": "2025",
+"areas": [
+"event classification",
+"anomaly detection"
+]
 },
 {
 "citation_count": 1,
@@ -992,7 +1421,10 @@
 "title": "Quantum Machine Learning for Track Reconstruction"
 }
 ],
-"earliest_date": "2025"
+"earliest_date": "2025",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 0,
@@ -1003,7 +1435,36 @@
 "title": "Jet Tagging with a Graph-Based Quantum Neural Network: First Study on the Feasibility and Outlook"
 }
 ],
-"earliest_date": "2025"
+"earliest_date": "2025",
+"areas": [
+"flavour and jet tagging"
+]
+},
+{
+"citation_count": 7,
+"control_number": 2854850,
+"titles": [
+{
+"source": "IEEE",
+"title": "Programming Variational Quantum Circuits with Quantum-Train Agent"
+},
+{
+"source": "arXiv",
+"title": "Programming Variational Quantum Circuits with Quantum-Train Agent"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph"
+],
+"value": "2412.01173"
+}
+],
+"earliest_date": "2024-12-02",
+"areas": [
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 9,
@@ -1024,7 +1485,11 @@
 "value": "2411.01641"
 }
 ],
-"earliest_date": "2024-11-03"
+"earliest_date": "2024-11-03",
+"areas": [
+"event classification",
+"flavour and jet tagging"
+]
 },
 {
 "citation_count": 7,
@@ -1052,7 +1517,8 @@
 "title": "A novel quantum machine learning classifier to search for new physics"
 }
 ],
-"earliest_date": "2024-10-24"
+"earliest_date": "2024-10-24",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -1073,21 +1539,13 @@
 "value": "2409.10902"
 }
 ],
-"earliest_date": "2024-09-17"
+"earliest_date": "2024-09-17",
+"areas": [
+"event classification"
+]
 },
 {
-"citation_count": 0,
-"control_number": 2869094,
-"titles": [
-{
-"source": "IEEE",
-"title": "MQML: Multi-Omic Quantum Machine Learning Based Cancer Classification, Biomarker Identification in Human Lung Adenocarcinoma"
-}
-],
-"earliest_date": "2024-09-15"
-},
-{
-"citation_count": 40,
+"citation_count": 42,
 "control_number": 2819854,
 "arxiv_eprints": [
 {
@@ -1115,7 +1573,11 @@
 "title": "Quantum Machine Learning Algorithms for Anomaly Detection: a Survey"
 }
 ],
-"earliest_date": "2024-08-20"
+"earliest_date": "2024-08-20",
+"areas": [
+"anomaly detection",
+"reviews and roadmaps"
+]
 },
 {
 "citation_count": 12,
@@ -1139,28 +1601,10 @@
 "title": "Quantum convolutional neural networks for jet images classification"
 }
 ],
-"earliest_date": "2024-08-16"
-},
-{
-"citation_count": 6,
-"control_number": 2807924,
-"titles": [
-{
-"source": "arXiv",
-"title": "Evaluating the Impact of Different Quantum Kernels on the Classification Performance of Support Vector Machine Algorithm: A Medical Dataset Application"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"cs.LG",
-"cs.AI",
-"quant-ph"
-],
-"value": "2407.09930"
-}
-],
-"earliest_date": "2024-07-13"
+"earliest_date": "2024-08-16",
+"areas": [
+"jet images and transformers"
+]
 },
 {
 "citation_count": 12,
@@ -1185,7 +1629,10 @@
 "title": "Unsupervised Beyond-Standard-Model Event Discovery at the LHC with a Novel Quantum Autoencoder"
 }
 ],
-"earliest_date": "2024-07-10"
+"earliest_date": "2024-07-10",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 1,
@@ -1208,10 +1655,13 @@
 "title": "Quantum Machine Learning With Canonical Variables"
 }
 ],
-"earliest_date": "2024-06-10"
+"earliest_date": "2024-06-10",
+"areas": [
+"lattice gauge theory and QFT dynamics"
+]
 },
 {
-"citation_count": 12,
+"citation_count": 13,
 "control_number": 2788456,
 "arxiv_eprints": [
 {
@@ -1236,7 +1686,8 @@
 "title": "Enforcing exact permutation and rotational symmetries in the application of quantum neural network on point cloud datasets"
 }
 ],
-"earliest_date": "2024-05-17"
+"earliest_date": "2024-05-17",
+"areas": []
 },
 {
 "citation_count": 12,
@@ -1264,7 +1715,10 @@
 "title": "Data augmentation experiments with style-based quantum generative adversarial networks on trapped-ion and superconducting-qubit technologies"
 }
 ],
-"earliest_date": "2024-05-07"
+"earliest_date": "2024-05-07",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 0,
@@ -1275,7 +1729,36 @@
 "title": "Quantum Machine Learning for data analysis at LHCb"
 }
 ],
-"earliest_date": "2024-05"
+"earliest_date": "2024-05",
+"areas": [
+"reviews and roadmaps"
+]
+},
+{
+"citation_count": 9,
+"control_number": 2781722,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph"
+],
+"value": "2404.18293"
+}
+],
+"titles": [
+{
+"source": "IOP",
+"title": "Quantum-enhanced learning with a controllable bosonic variational sensor network"
+},
+{
+"source": "arXiv",
+"title": "Quantum-enhanced learning with a controllable bosonic variational sensor network"
+}
+],
+"earliest_date": "2024-04-28",
+"areas": [
+"dark matter and axions"
+]
 },
 {
 "citation_count": 2,
@@ -1298,7 +1781,25 @@
 "title": "Muon/Pion Identification at BESIII based on Variational Quantum Classifier"
 }
 ],
-"earliest_date": "2024-04-26"
+"earliest_date": "2024-04-26",
+"areas": [
+"trigger, calibration and reconstruction"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2776187,
+"titles": [
+{
+"source": "International Society for Optics and Photonics",
+"title": "Machine-learning enhanced quantum state tomography and quantum noise reduction to the advanced gravitational wave detectors"
+}
+],
+"earliest_date": "2024-03-13",
+"areas": [
+"astroparticle, cosmology, gravitational waves",
+"quantum data and learning quantum systems"
+]
 },
 {
 "citation_count": 19,
@@ -1323,7 +1824,8 @@
 "title": "Jet Discrimination with Quantum Complete Graph Neural Network"
 }
 ],
-"earliest_date": "2024-03-07"
+"earliest_date": "2024-03-07",
+"areas": []
 },
 {
 "citation_count": 22,
@@ -1352,7 +1854,38 @@
 "title": "Guided Quantum Compression for High Dimensional Data Classification"
 }
 ],
-"earliest_date": "2024-02-14"
+"earliest_date": "2024-02-14",
+"areas": [
+"event classification"
+]
+},
+{
+"citation_count": 14,
+"control_number": 2756317,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"hep-ph"
+],
+"value": "2402.04322"
+}
+],
+"titles": [
+{
+"source": "MDPI",
+"title": "Characterization of a Transmon Qubit in a 3D Cavity for Quantum Machine Learning and Photon Counting"
+},
+{
+"source": "arXiv",
+"title": "Characterization of a Transmon Qubit in a 3D Cavity for Quantum Machine Learning and Photon Counting"
+}
+],
+"earliest_date": "2024-02-06",
+"areas": [
+"parton distributions",
+"dark matter and axions"
+]
 },
 {
 "citation_count": 1,
@@ -1363,7 +1896,8 @@
 "title": "Improving Noisy Hybrid Quantum Graph Neural Networks for Particle Decay Tree Reconstruction"
 }
 ],
-"earliest_date": "2024"
+"earliest_date": "2024",
+"areas": []
 },
 {
 "citation_count": 2,
@@ -1374,7 +1908,10 @@
 "title": "Zc(3900) observation at BESIII with QSVM method"
 }
 ],
-"earliest_date": "2024"
+"earliest_date": "2024",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 0,
@@ -1385,7 +1922,10 @@
 "title": "Precise Quantum Angle Generator Designed for Noisy Quantum Devices"
 }
 ],
-"earliest_date": "2024"
+"earliest_date": "2024",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 2,
@@ -1396,7 +1936,10 @@
 "title": "Pion/Kaon Identification at STCF DTOF Based on Classical/Quantum Convolutional Neural Network"
 }
 ],
-"earliest_date": "2024"
+"earliest_date": "2024",
+"areas": [
+"trigger, calibration and reconstruction"
+]
 },
 {
 "citation_count": 0,
@@ -1407,7 +1950,26 @@
 "title": "Higgs boson precision measurements in the H($\\to$b$\\bar b$) decay channel with the CMS experiment"
 }
 ],
-"earliest_date": "2024"
+"earliest_date": "2024",
+"areas": [
+"event classification",
+"scattering, parton showers and event generators"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2837565,
+"titles": [
+{
+"source": "Maryland U., College Park",
+"title": "Excursion in the Quantum Loss Landscape: Learning, Generating and Simulating in the Quantum World"
+}
+],
+"earliest_date": "2024",
+"areas": [
+"detector simulation (generative)",
+"lattice gauge theory and QFT dynamics"
+]
 },
 {
 "citation_count": 0,
@@ -1418,7 +1980,52 @@
 "title": "New directions for quantum machine learning: data symmetries, non-unitary techniques and privacy"
 }
 ],
-"earliest_date": "2024"
+"earliest_date": "2024",
+"areas": []
+},
+{
+"citation_count": 8,
+"control_number": 2738805,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"cs.LG"
+],
+"value": "2312.11337"
+}
+],
+"titles": [
+{
+"source": "IEEE",
+"title": "Challenges for Reinforcement Learning in Quantum Circuit Design"
+},
+{
+"source": "arXiv",
+"title": "Challenges for Reinforcement Learning in Quantum Circuit Design"
+},
+{
+"source": "arXiv",
+"title": "Challenges for Reinforcement Learning in Quantum Computing"
+}
+],
+"earliest_date": "2023-12-18",
+"areas": []
+},
+{
+"citation_count": 2,
+"control_number": 2753399,
+"titles": [
+{
+"source": "IEEE",
+"title": "QGFORMER: Quantum-Classical Hybrid Transformer Architecture for Gravitational Wave Detection"
+}
+],
+"earliest_date": "2023-12-15",
+"areas": [
+"jet images and transformers",
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 0,
@@ -1433,7 +2040,10 @@
 "title": "Precise Quantum Angle Generator Designed for Noisy Quantum Devices"
 }
 ],
-"earliest_date": "2023-12-14"
+"earliest_date": "2023-12-14",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 4,
@@ -1453,10 +2063,43 @@
 "value": "2310.10255"
 }
 ],
-"earliest_date": "2023-10-16"
+"earliest_date": "2023-10-16",
+"areas": [
+"tracking"
+]
 },
 {
-"citation_count": 11,
+"citation_count": 1,
+"control_number": 2706471,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"cond-mat.dis-nn",
+"gr-qc",
+"hep-th",
+"math.QA"
+],
+"value": "2310.03632"
+}
+],
+"titles": [
+{
+"source": "WILEY",
+"title": "Exact Evaluation of Hexagonal Spin-Networks for Topological Quantum Neural Networks"
+},
+{
+"source": "arXiv",
+"title": "The exact evaluation of hexagonal spin-networks and topological quantum neural networks"
+}
+],
+"earliest_date": "2023-10-05",
+"areas": [
+"lattice gauge theory and QFT dynamics"
+]
+},
+{
+"citation_count": 12,
 "control_number": 2710774,
 "titles": [
 {
@@ -1464,10 +2107,42 @@
 "title": "Comparing quantum and classical machine learning for Vector Boson Scattering background reduction at the Large Hadron Collider"
 }
 ],
-"earliest_date": "2023-08-09"
+"earliest_date": "2023-08-09",
+"areas": [
+"event classification",
+"scattering, parton showers and event generators"
+]
 },
 {
-"citation_count": 11,
+"citation_count": 23,
+"control_number": 2677272,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"nucl-ex",
+"nucl-th"
+],
+"value": "2307.07332"
+}
+],
+"titles": [
+{
+"source": "Wiley",
+"title": "Nuclear Physics in the Era of Quantum Computing and Quantum Machine Learning"
+},
+{
+"source": "arXiv",
+"title": "Nuclear Physics in the Era of Quantum Computing and Quantum Machine Learning"
+}
+],
+"earliest_date": "2023-07-14",
+"areas": [
+"nuclear physics"
+]
+},
+{
+"citation_count": 12,
 "control_number": 2675992,
 "arxiv_eprints": [
 {
@@ -1488,10 +2163,13 @@
 "title": "Precise Image Generation on Current Noisy Quantum Computing Devices"
 }
 ],
-"earliest_date": "2023-07-11"
+"earliest_date": "2023-07-11",
+"areas": [
+"trigger, calibration and reconstruction"
+]
 },
 {
-"citation_count": 19,
+"citation_count": 20,
 "control_number": 2673374,
 "arxiv_eprints": [
 {
@@ -1513,10 +2191,15 @@
 "title": "Quantum data learning for quantum simulations in high-energy physics"
 }
 ],
-"earliest_date": "2023-06-29"
+"earliest_date": "2023-06-29",
+"areas": [
+"lattice gauge theory and QFT dynamics",
+"scattering, parton showers and event generators",
+"quantum data and learning quantum systems"
+]
 },
 {
-"citation_count": 64,
+"citation_count": 68,
 "control_number": 2672696,
 "titles": [
 {
@@ -1533,10 +2216,11 @@
 "value": "2306.16028"
 }
 ],
-"earliest_date": "2023-06-28"
+"earliest_date": "2023-06-28",
+"areas": []
 },
 {
-"citation_count": 9,
+"citation_count": 10,
 "control_number": 2656704,
 "arxiv_eprints": [
 {
@@ -1556,10 +2240,14 @@
 "title": "Boosted Ensembles of Qubit and Continuous Variable Quantum Support Vector Machines for B Meson Flavour Tagging"
 }
 ],
-"earliest_date": "2023-05-04"
+"earliest_date": "2023-05-04",
+"areas": [
+"flavour and jet tagging",
+"tracking"
+]
 },
 {
-"citation_count": 30,
+"citation_count": 31,
 "control_number": 2656225,
 "arxiv_eprints": [
 {
@@ -1580,7 +2268,10 @@
 "title": "Quantum Fourier Iterative Amplitude Estimation"
 }
 ],
-"earliest_date": "2023-05-02"
+"earliest_date": "2023-05-02",
+"areas": [
+"scattering, parton showers and event generators"
+]
 },
 {
 "citation_count": 16,
@@ -1604,10 +2295,13 @@
 "title": "Long-lived Particles Anomaly Detection with Parametrized Quantum Circuits"
 }
 ],
-"earliest_date": "2023-02-13"
+"earliest_date": "2023-02-13",
+"areas": [
+"anomaly detection"
+]
 },
 {
-"citation_count": 77,
+"citation_count": 78,
 "control_number": 2626710,
 "arxiv_eprints": [
 {
@@ -1629,7 +2323,10 @@
 "title": "Quantum anomaly detection in the latent space of proton collision events at the LHC"
 }
 ],
-"earliest_date": "2023-01-25"
+"earliest_date": "2023-01-25",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 4,
@@ -1640,7 +2337,10 @@
 "title": "Application of the Quantum Kernel Algorithm on the Particle Identification at the BESIII Experiment"
 }
 ],
-"earliest_date": "2023"
+"earliest_date": "2023",
+"areas": [
+"trigger, calibration and reconstruction"
+]
 },
 {
 "citation_count": 1,
@@ -1651,7 +2351,10 @@
 "title": "Quantum machine learning in the latent space of high energy physics events"
 }
 ],
-"earliest_date": "2023"
+"earliest_date": "2023",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 0,
@@ -1662,7 +2365,11 @@
 "title": "Machine learning applications for new physics searches at CERN's Large Hadron Collider"
 }
 ],
-"earliest_date": "2023"
+"earliest_date": "2023",
+"areas": [
+"event classification",
+"anomaly detection"
+]
 },
 {
 "citation_count": 0,
@@ -1673,7 +2380,8 @@
 "title": "Quantum Machine Learning for $b$-jet charge identification"
 }
 ],
-"earliest_date": "2022-11-26"
+"earliest_date": "2022-11-26",
+"areas": []
 },
 {
 "citation_count": 14,
@@ -1699,7 +2407,8 @@
 "title": "Fitting a Collider in a Quantum Computer: Tackling the Challenges of Quantum Machine Learning for Big Datasets"
 }
 ],
-"earliest_date": "2022-11-06"
+"earliest_date": "2022-11-06",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -1710,7 +2419,10 @@
 "title": "Quantum Machine Learning Applications in High-Energy Physics (Invited Paper)"
 }
 ],
-"earliest_date": "2022-10-29"
+"earliest_date": "2022-10-29",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 4,
@@ -1725,7 +2437,34 @@
 "title": "Quantum Machine Learning Applications in High-Energy Physics (Invited Paper)"
 }
 ],
-"earliest_date": "2022-10-29"
+"earliest_date": "2022-10-29",
+"areas": [
+"event classification"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2163366,
+"titles": [
+{
+"source": "arXiv",
+"title": "Gamma-hadron Separation in Imaging Atmospheric Cherenkov Telescopes using Quantum Classifiers"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"astro-ph.IM",
+"astro-ph.HE"
+],
+"value": "2210.03771"
+}
+],
+"earliest_date": "2022-10-07",
+"areas": [
+"event classification",
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 14,
@@ -1749,10 +2488,13 @@
 "title": "Application of Quantum Machine Learning in a Higgs Physics Study at the CEPC"
 }
 ],
-"earliest_date": "2022-09-26"
+"earliest_date": "2022-09-26",
+"areas": [
+"event classification"
+]
 },
 {
-"citation_count": 40,
+"citation_count": 41,
 "control_number": 2097616,
 "arxiv_eprints": [
 {
@@ -1775,7 +2517,10 @@
 "title": "Quantum Anomaly Detection for Collider Physics"
 }
 ],
-"earliest_date": "2022-06-16"
+"earliest_date": "2022-06-16",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 54,
@@ -1803,7 +2548,10 @@
 "title": "Quantum Machine Learning for $b$-jet charge identification"
 }
 ],
-"earliest_date": "2022-02-28"
+"earliest_date": "2022-02-28",
+"areas": [
+"flavour and jet tagging"
+]
 },
 {
 "citation_count": 5,
@@ -1814,7 +2562,10 @@
 "title": "Application of Quantum Machine Learning to High Energy Physics Analysis at LHC Using Quantum Computer Simulators and Quantum Computer Hardware"
 }
 ],
-"earliest_date": "2022-02-24"
+"earliest_date": "2022-02-24",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 26,
@@ -1825,10 +2576,11 @@
 "title": "Challenges and opportunities in quantum machine learning for high-energy physics"
 }
 ],
-"earliest_date": "2022-02-15"
+"earliest_date": "2022-02-15",
+"areas": []
 },
 {
-"citation_count": 739,
+"citation_count": 757,
 "control_number": 2643151,
 "arxiv_eprints": [
 {
@@ -1846,7 +2598,11 @@
 "title": "Challenges and Opportunities in Quantum Machine Learning"
 }
 ],
-"earliest_date": "2022"
+"earliest_date": "2022",
+"areas": [
+"quantum data and learning quantum systems",
+"reviews and roadmaps"
+]
 },
 {
 "citation_count": 7,
@@ -1865,7 +2621,8 @@
 "title": "Correction to: A report on teaching a series of online lectures on quantum computing from CERN"
 }
 ],
-"earliest_date": "2021-05-15"
+"earliest_date": "2021-05-15",
+"areas": []
 },
 {
 "citation_count": 51,
@@ -1891,7 +2648,10 @@
 "title": "Higgs analysis with quantum classifiers"
 }
 ],
-"earliest_date": "2021-04-15"
+"earliest_date": "2021-04-15",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 1,
@@ -1902,10 +2662,13 @@
 "title": "Application of Quantum Machine Learning to High Energy Physics Analysis at LHC using IBM Quantum Computer Simulators and IBM Quantum Computer Hardware"
 }
 ],
-"earliest_date": "2021-04-15"
+"earliest_date": "2021-04-15",
+"areas": [
+"event classification"
+]
 },
 {
-"citation_count": 110,
+"citation_count": 112,
 "control_number": 1857931,
 "arxiv_eprints": [
 {
@@ -1926,7 +2689,10 @@
 "title": "Application of Quantum Machine Learning using the Quantum Kernel Algorithm on High Energy Physics Analysis at the LHC"
 }
 ],
-"earliest_date": "2021-04-11"
+"earliest_date": "2021-04-11",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 37,
@@ -1950,7 +2716,10 @@
 "title": "Quantum Support Vector Machines for Continuum Suppression in B Meson Decays"
 }
 ],
-"earliest_date": "2021-03-22"
+"earliest_date": "2021-03-22",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 45,
@@ -1973,7 +2742,8 @@
 "value": "2101.06189"
 }
 ],
-"earliest_date": "2021-01-15"
+"earliest_date": "2021-01-15",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -1988,7 +2758,10 @@
 "title": "Searching for New Physics using Classical and Quantum Machine Learning"
 }
 ],
-"earliest_date": "2021"
+"earliest_date": "2021",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 0,
@@ -1999,10 +2772,13 @@
 "title": "Quantum Machine Learning for HEP Detector Simulations"
 }
 ],
-"earliest_date": "2021"
+"earliest_date": "2021",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
-"citation_count": 174,
+"citation_count": 176,
 "control_number": 1837821,
 "arxiv_eprints": [
 {
@@ -2026,7 +2802,10 @@
 "title": "Quantum Convolutional Neural Networks for High Energy Physics Data Analysis"
 }
 ],
-"earliest_date": "2020-12-22"
+"earliest_date": "2020-12-22",
+"areas": [
+"neutrino physics"
+]
 },
 {
 "citation_count": 84,
@@ -2050,7 +2829,11 @@
 "title": "Application of Quantum Machine Learning using the Quantum Variational Classifier Method to High Energy Physics Analysis at the LHC on IBM Quantum Computer Simulator and Hardware with 10 qubits"
 }
 ],
-"earliest_date": "2020-12-21"
+"earliest_date": "2020-12-21",
+"areas": [
+"event classification",
+"dark matter and axions"
+]
 },
 {
 "citation_count": 5,
@@ -2069,10 +2852,14 @@
 "title": "Quantum Machine Learning and its Supremacy in High Energy Physics"
 }
 ],
-"earliest_date": "2020-11-17"
+"earliest_date": "2020-11-17",
+"areas": [
+"tracking",
+"trigger, calibration and reconstruction"
+]
 },
 {
-"citation_count": 84,
+"citation_count": 85,
 "control_number": 1822903,
 "arxiv_eprints": [
 {
@@ -2090,7 +2877,8 @@
 "title": "Quantum Machine Learning for Particle Physics using a Variational Quantum Classifier"
 }
 ],
-"earliest_date": "2020-10-14"
+"earliest_date": "2020-10-14",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -2101,10 +2889,13 @@
 "title": "Application of Quantum Machine Learning to High Energy Physics Analysis at LHC using IBM Quantum Computer Simulators and IBM Quantum Computer Hardware"
 }
 ],
-"earliest_date": "2020-10-03"
+"earliest_date": "2020-10-03",
+"areas": [
+"event classification"
+]
 },
 {
-"citation_count": 143,
+"citation_count": 144,
 "control_number": 1796743,
 "arxiv_eprints": [
 {
@@ -2121,7 +2912,8 @@
 "title": "Quantum Machine Learning in High Energy Physics"
 }
 ],
-"earliest_date": "2020-05-18"
+"earliest_date": "2020-05-18",
+"areas": []
 },
 {
 "citation_count": 67,
@@ -2147,7 +2939,10 @@
 "title": "Event Classification with Quantum Machine Learning in High-Energy Physics"
 }
 ],
-"earliest_date": "2020-02-23"
+"earliest_date": "2020-02-23",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 4,
@@ -2158,10 +2953,13 @@
 "title": "Application of Quantum Machine Learning to High Energy Physics Analysis at LHC using IBM Quantum Computer Simulators and IBM Quantum Computer Hardware"
 }
 ],
-"earliest_date": "2019-12-17"
+"earliest_date": "2019-12-17",
+"areas": [
+"event classification"
+]
 },
 {
-"citation_count": 29,
+"citation_count": 30,
 "control_number": 1749714,
 "arxiv_eprints": [
 {
@@ -2183,7 +2981,60 @@
 "title": "Quantum adiabatic machine learning with zooming"
 }
 ],
-"earliest_date": "2019-08-13"
+"earliest_date": "2019-08-13",
+"areas": [
+"event classification"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3241387,
+"titles": [
+{
+"source": "arXiv",
+"title": "PyQuantumKit: Portable quantum programming across heterogeneous software stacks and hardware architectures"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"cs.SE",
+"hep-lat",
+"physics.comp-ph"
+],
+"value": "2612.18730"
+}
+],
+"earliest_date": "2026-12-11",
+"areas": [
+"lattice gauge theory and QFT dynamics",
+"quantum data and learning quantum systems"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3246616,
+"titles": [
+{
+"source": "arXiv",
+"title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"cs.AI",
+"cs.LG",
+"quant-ph"
+],
+"value": "2612.35740"
+}
+],
+"earliest_date": "2026-11-17",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 2,
@@ -2206,7 +3057,8 @@
 "value": "2609.02781"
 }
 ],
-"earliest_date": "2026-09-02"
+"earliest_date": "2026-09-02",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -2226,10 +3078,11 @@
 "value": "2608.27333"
 }
 ],
-"earliest_date": "2026-08-27"
+"earliest_date": "2026-08-27",
+"areas": []
 },
 {
-"citation_count": 1,
+"citation_count": 2,
 "control_number": 3182662,
 "arxiv_eprints": [
 {
@@ -2254,18 +3107,10 @@
 "title": "Statevector-Referenced Geometry Survival of a Four-Qubit ZZ Quantum Kernel on IBM Quantum Hardware: A Fixed-Subset Diagnostic Across Three Execution Configurations"
 }
 ],
-"earliest_date": "2026-07-22"
-},
-{
-"citation_count": 0,
-"control_number": 3154065,
-"titles": [
-{
-"source": "MDPI",
-"title": "Quantum-Enhanced Multimodal Fusion Networks for Integrated Cancer Diagnosis: Combining CT, Genomics, and Clinical Records"
-}
-],
-"earliest_date": "2026-04-02"
+"earliest_date": "2026-07-22",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 1,
@@ -2276,7 +3121,12 @@
 "title": "Quantum feasibility verification and advantage exploration in high-energy physics: frontier algorithms for jet reconstruction and event classification"
 }
 ],
-"earliest_date": "2026-02-10"
+"earliest_date": "2026-02-10",
+"areas": [
+"event classification",
+"jet clustering",
+"scattering, parton showers and event generators"
+]
 },
 {
 "citation_count": 0,
@@ -2287,10 +3137,37 @@
 "title": "Group Invariance in Quantum Fidelity Kernels for Vector Boson Scattering at the LHC"
 }
 ],
-"earliest_date": "2026-01-08"
+"earliest_date": "2026-01-08",
+"areas": [
+"detector simulation (generative)",
+"scattering, parton showers and event generators"
+]
 },
 {
-"citation_count": 9,
+"citation_count": 0,
+"control_number": 2908096,
+"titles": [
+{
+"source": "arXiv",
+"title": "Variational Quantum Self-Organizing Map"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph"
+],
+"value": "2504.03584"
+}
+],
+"earliest_date": "2025-04-04",
+"areas": [
+"lattice gauge theory and QFT dynamics",
+"quantum data and learning quantum systems"
+]
+},
+{
+"citation_count": 10,
 "control_number": 2827212,
 "arxiv_eprints": [
 {
@@ -2310,7 +3187,10 @@
 "title": "Detect anomalous quartic gauge couplings at muon colliders with quantum kernel k-means"
 }
 ],
-"earliest_date": "2024-09-11"
+"earliest_date": "2024-09-11",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 17,
@@ -2334,10 +3214,13 @@
 "title": "Reconstructing charged particle track segments with a quantum-enhanced support vector machine"
 }
 ],
-"earliest_date": "2022-12-14"
+"earliest_date": "2022-12-14",
+"areas": [
+"tracking"
+]
 },
 {
-"citation_count": 20,
+"citation_count": 22,
 "control_number": 2155340,
 "arxiv_eprints": [
 {
@@ -2358,7 +3241,34 @@
 "title": "Structure Learning of Quantum Embeddings"
 }
 ],
-"earliest_date": "2022-09-22"
+"earliest_date": "2022-09-22",
+"areas": []
+},
+{
+"citation_count": 13,
+"control_number": 2854889,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph"
+],
+"value": "2412.01664"
+}
+],
+"titles": [
+{
+"source": "IOP",
+"title": "Enhanced feature encoding and classification on distributed quantum hardware"
+},
+{
+"source": "arXiv",
+"title": "Enhanced feature encoding and classification on distributed quantum hardware"
+}
+],
+"earliest_date": "2024-12-02",
+"areas": [
+"neutrino physics"
+]
 },
 {
 "citation_count": 2,
@@ -2382,7 +3292,8 @@
 "title": "Model Performance Prediction for Hyperparameter Optimization of Deep Learning Models Using High Performance Computing and Quantum Annealing"
 }
 ],
-"earliest_date": "2023-11-29"
+"earliest_date": "2023-11-29",
+"areas": []
 },
 {
 "citation_count": 9,
@@ -2409,7 +3320,10 @@
 "title": "Optimize the event selection strategy the study the anomalous quartic gauge couplings at muon colliders using the support vector machine"
 }
 ],
-"earliest_date": "2023-11-26"
+"earliest_date": "2023-11-26",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 46,
@@ -2434,7 +3348,10 @@
 "title": "Unravelling physics beyond the standard model with classical and quantum anomaly detection"
 }
 ],
-"earliest_date": "2023-01-25"
+"earliest_date": "2023-01-25",
+"areas": [
+"anomaly detection"
+]
 },
 {
 "citation_count": 0,
@@ -2448,7 +3365,48 @@
 "title": "Feasibility Study of QNN-Based Latent Space Generation for Fast Calorimeter Simulation in ATLAS"
 }
 ],
-"earliest_date": "2026-10-21"
+"earliest_date": "2026-10-21",
+"areas": [
+"detector simulation (generative)"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3241790,
+"titles": [
+{
+"source": "IEEE",
+"title": "Hybrid Quantum Neural Networks for State-of-Polarization Event Classification in Optical Fiber Sensing"
+}
+],
+"earliest_date": "2026-09-15",
+"areas": [
+"event classification"
+]
+},
+{
+"citation_count": 1,
+"control_number": 3109578,
+"titles": [
+{
+"source": "arXiv",
+"title": "Evaluating state-of-the-art cloud quantum computers for quantum neural networks in gravitational waves data analysis"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"astro-ph.CO",
+"astro-ph.IM",
+"physics.data-an"
+],
+"value": "2601.14036"
+}
+],
+"earliest_date": "2026-01-20",
+"areas": [
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 0,
@@ -2472,10 +3430,17 @@
 "title": "Quantum computing applications in High Energy Physics: clustering, integration and generative models"
 }
 ],
-"earliest_date": "2025-12-01"
+"earliest_date": "2025-12-01",
+"areas": [
+"event classification",
+"jet clustering",
+"detector simulation (generative)",
+"lattice gauge theory and QFT dynamics",
+"scattering, parton showers and event generators"
+]
 },
 {
-"citation_count": 26,
+"citation_count": 27,
 "control_number": 2830427,
 "arxiv_eprints": [
 {
@@ -2496,12 +3461,42 @@
 "title": "Quantum integration of decay rates at second order in perturbation theory"
 }
 ],
-"earliest_date": "2024-09-18"
+"earliest_date": "2024-09-18",
+"areas": [
+"lattice gauge theory and QFT dynamics",
+"scattering, parton showers and event generators"
+]
+},
+{
+"citation_count": 28,
+"control_number": 1668149,
+"titles": [
+{
+"source": "arXiv",
+"title": "Classicalization Clearly: Quantum Transition into States of Maximal Memory Storage Capacity"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"hep-th",
+"cond-mat.dis-nn",
+"quant-ph"
+],
+"value": "1804.06154"
+}
+],
+"earliest_date": "2018-04-17",
+"areas": []
 },
 {
 "citation_count": 0,
 "control_number": 3180494,
 "titles": [
+{
+"source": "arXiv",
+"title": "Quantum computing approach to track reconstruction in strip-type particle detectors"
+},
 {
 "source": "arXiv",
 "title": "A Quantum Computing Approach to Track Reconstruction in Strip-Type Detectors"
@@ -2517,7 +3512,10 @@
 "value": "2607.12821"
 }
 ],
-"earliest_date": "2026-07-14"
+"earliest_date": "2026-07-14",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 0,
@@ -2542,10 +3540,13 @@
 "title": "Optimization-based Unfolding in High-Energy Physics"
 }
 ],
-"earliest_date": "2026-02-26"
+"earliest_date": "2026-02-26",
+"areas": [
+"reviews and roadmaps"
+]
 },
 {
-"citation_count": 2,
+"citation_count": 3,
 "control_number": 3133712,
 "titles": [
 {
@@ -2553,7 +3554,10 @@
 "title": "Tabu-Enhanced Simulated Bifurcation for combinatorial optimization"
 }
 ],
-"earliest_date": "2026-02-10"
+"earliest_date": "2026-02-10",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 0,
@@ -2564,10 +3568,13 @@
 "title": "Quantum annealing applications in high-energy phenomenology"
 }
 ],
-"earliest_date": "2026"
+"earliest_date": "2026",
+"areas": [
+"reviews and roadmaps"
+]
 },
 {
-"citation_count": 1,
+"citation_count": 2,
 "control_number": 3085415,
 "arxiv_eprints": [
 {
@@ -2589,7 +3596,11 @@
 "title": "Quantum artificial intelligence for pattern recognition at high-energy colliders: Tales of Three \"Quantum's\""
 }
 ],
-"earliest_date": "2025-11-20"
+"earliest_date": "2025-11-20",
+"areas": [
+"tracking",
+"reviews and roadmaps"
+]
 },
 {
 "citation_count": 0,
@@ -2613,7 +3624,10 @@
 "value": "2505.05066"
 }
 ],
-"earliest_date": "2025-05-08"
+"earliest_date": "2025-05-08",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 0,
@@ -2624,7 +3638,8 @@
 "title": "Study and application of QUnfold, an innovative Quantum Annealing-based Unfolding tool, using simulated ATLAS data"
 }
 ],
-"earliest_date": "2025-03-31"
+"earliest_date": "2025-03-31",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -2639,7 +3654,8 @@
 "title": "Measurement of the WbWb cross-section in the dilepton channel using classical and quantum computing techniques with the ATLAS detector at the LHC"
 }
 ],
-"earliest_date": "2025-03-28"
+"earliest_date": "2025-03-28",
+"areas": []
 },
 {
 "citation_count": 5,
@@ -2664,7 +3680,10 @@
 "value": "2410.14233"
 }
 ],
-"earliest_date": "2024-10-18"
+"earliest_date": "2024-10-18",
+"areas": [
+"jet clustering"
+]
 },
 {
 "citation_count": 11,
@@ -2692,7 +3711,10 @@
 "title": "Quantum-Annealing-Inspired Algorithms for Track Reconstruction at High-Energy Colliders"
 }
 ],
-"earliest_date": "2024-02-22"
+"earliest_date": "2024-02-22",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 2,
@@ -2703,7 +3725,10 @@
 "title": "Application of quantum computing techniques in particle tracking at LHC"
 }
 ],
-"earliest_date": "2024"
+"earliest_date": "2024",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 23,
@@ -2728,31 +3753,10 @@
 "title": "CaloQVAE : Simulating high-energy particle-calorimeter interactions using hybrid quantum-classical generative models"
 }
 ],
-"earliest_date": "2023-12-05"
-},
-{
-"citation_count": 23,
-"control_number": 2666531,
-"arxiv_eprints": [
-{
-"categories": [
-"hep-th",
-"cs.AI"
-],
-"value": "2306.03147"
-}
-],
-"titles": [
-{
-"source": "WILEY",
-"title": "Decoding Nature with Nature's Tools: Heterotic Line Bundle Models of Particle Physics with Genetic Algorithms and Quantum Annealing"
-},
-{
-"source": "arXiv",
-"title": "Decoding Nature with Nature's Tools: Heterotic Line Bundle Models of Particle Physics with Genetic Algorithms and Quantum Annealing"
-}
-],
-"earliest_date": "2023-06-05"
+"earliest_date": "2023-12-05",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 12,
@@ -2774,10 +3778,69 @@
 "value": "2210.07430"
 }
 ],
-"earliest_date": "2022-10-13"
+"earliest_date": "2022-10-13",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
-"citation_count": 4,
+"citation_count": 23,
+"control_number": 2155336,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph"
+],
+"value": "2209.11044"
+}
+],
+"titles": [
+{
+"source": "IOP",
+"title": "Hybrid actor-critic algorithm for quantum reinforcement learning at CERN beam lines"
+},
+{
+"source": "arXiv",
+"title": "Hybrid actor-critic algorithm for quantum reinforcement learning at CERN beam lines"
+}
+],
+"earliest_date": "2022-09-22",
+"areas": [
+"accelerators and beams"
+]
+},
+{
+"citation_count": 10,
+"control_number": 2098427,
+"arxiv_eprints": [
+{
+"categories": [
+"hep-th",
+"math-ph",
+"math.MP",
+"physics.comp-ph",
+"quant-ph"
+],
+"value": "2206.09956"
+}
+],
+"titles": [
+{
+"source": "WILEY",
+"title": "Ising Machines for Diophantine Problems in Physics"
+},
+{
+"source": "arXiv",
+"title": "Ising Machines for Diophantine Problems in Physics"
+}
+],
+"earliest_date": "2022-06-20",
+"areas": [
+"anomaly detection"
+]
+},
+{
+"citation_count": 5,
 "control_number": 2086422,
 "arxiv_eprints": [
 {
@@ -2799,7 +3862,8 @@
 "title": "Degeneracy Engineering for Classical and Quantum Annealing: A Case Study of Sparse Linear Regression in Collider Physics"
 }
 ],
-"earliest_date": "2022-05-20"
+"earliest_date": "2022-05-20",
+"areas": []
 },
 {
 "citation_count": 27,
@@ -2824,10 +3888,65 @@
 "title": "Quantum Annealing for Jet Clustering with Thrust"
 }
 ],
-"earliest_date": "2022-05-05"
+"earliest_date": "2022-05-05",
+"areas": [
+"jet clustering",
+"trigger, calibration and reconstruction"
+]
 },
 {
-"citation_count": 24,
+"citation_count": 9,
+"control_number": 1939722,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"hep-lat",
+"stat.ML"
+],
+"value": "2110.02142"
+}
+],
+"titles": [
+{
+"source": "Springer",
+"title": "Lossy compression of statistical data using quantum annealer"
+},
+{
+"source": "arXiv",
+"title": "Lossy compression of statistical data using quantum annealer"
+}
+],
+"earliest_date": "2021-10-05",
+"areas": []
+},
+{
+"citation_count": 1,
+"control_number": 2000304,
+"titles": [
+{
+"source": "arXiv",
+"title": "Duality approach to quantum annealing of the 3-XORSAT problem"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"cond-mat.dis-nn",
+"cond-mat.stat-mech"
+],
+"value": "2106.06344"
+}
+],
+"earliest_date": "2021-06-11",
+"areas": [
+"lattice gauge theory and QFT dynamics",
+"reviews and roadmaps"
+]
+},
+{
+"citation_count": 25,
 "control_number": 2710261,
 "arxiv_eprints": [
 {
@@ -2848,7 +3967,10 @@
 "title": "A Review of Machine Learning Classification Using Quantum Annealing for Real-world Applications"
 }
 ],
-"earliest_date": "2021-06-05"
+"earliest_date": "2021-06-05",
+"areas": [
+"reviews and roadmaps"
+]
 },
 {
 "citation_count": 9,
@@ -2875,7 +3997,10 @@
 "title": "Quantum algorithm for the classification of Supersymmetric top quark events"
 }
 ],
-"earliest_date": "2021-05-31"
+"earliest_date": "2021-05-31",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 5,
@@ -2886,7 +4011,8 @@
 "title": "Startup Qilimanjaro\u2014towards a European full-stack coherent quantum annealer platform"
 }
 ],
-"earliest_date": "2021-02-27"
+"earliest_date": "2021-02-27",
+"areas": []
 },
 {
 "citation_count": 34,
@@ -2910,7 +4036,10 @@
 "title": "Adiabatic Quantum Algorithm for Multijet Clustering in High Energy Physics"
 }
 ],
-"earliest_date": "2020-12-28"
+"earliest_date": "2020-12-28",
+"areas": [
+"jet clustering"
+]
 },
 {
 "citation_count": 11,
@@ -2934,7 +4063,38 @@
 "title": "Particle Track Classification Using Quantum Associative Memory"
 }
 ],
-"earliest_date": "2020-11-23"
+"earliest_date": "2020-11-23",
+"areas": [
+"tracking"
+]
+},
+{
+"citation_count": 23,
+"control_number": 1794718,
+"arxiv_eprints": [
+{
+"categories": [
+"nucl-th",
+"physics.comp-ph",
+"quant-ph"
+],
+"value": "2005.03568"
+}
+],
+"titles": [
+{
+"source": "APS",
+"title": "Exact representations of many-body interactions with restricted-Boltzmann-machine neural networks"
+},
+{
+"source": "arXiv",
+"title": "Exact representations of many body interactions with RBM neural networks"
+}
+],
+"earliest_date": "2020-05-07",
+"areas": [
+"nuclear physics"
+]
 },
 {
 "citation_count": 13,
@@ -2945,31 +4105,10 @@
 "title": "Quantum annealing algorithms for track pattern recognition"
 }
 ],
-"earliest_date": "2020"
-},
-{
-"citation_count": 14,
-"control_number": 1997796,
-"titles": [
-{
-"source": "Elsevier Inc.",
-"title": "Quantum processor-inspired machine learning in the biomedical sciences"
-},
-{
-"source": "arXiv",
-"title": "Quantum processor-inspired machine learning in the biomedical sciences"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph",
-"q-bio.GN"
-],
-"value": "1909.06206"
-}
-],
-"earliest_date": "2019-09-12"
+"earliest_date": "2020",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 81,
@@ -2989,7 +4128,10 @@
 "title": "Quantum Algorithms for Jet Clustering"
 }
 ],
-"earliest_date": "2019-08-23"
+"earliest_date": "2019-08-23",
+"areas": [
+"jet clustering"
+]
 },
 {
 "citation_count": 12,
@@ -3014,10 +4156,11 @@
 "title": "Unfolding as Quantum Annealing"
 }
 ],
-"earliest_date": "2019-08-22"
+"earliest_date": "2019-08-22",
+"areas": []
 },
 {
-"citation_count": 50,
+"citation_count": 51,
 "control_number": 1749369,
 "arxiv_eprints": [
 {
@@ -3043,7 +4186,10 @@
 "title": "Charged Particle Tracking with Quantum Annealing-Inspired Optimization"
 }
 ],
-"earliest_date": "2019-08-12"
+"earliest_date": "2019-08-12",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 23,
@@ -3063,10 +4209,14 @@
 "value": "1903.08879"
 }
 ],
-"earliest_date": "2019-03-21"
+"earliest_date": "2019-03-21",
+"areas": [
+"tracking",
+"trigger, calibration and reconstruction"
+]
 },
 {
-"citation_count": 65,
+"citation_count": 66,
 "control_number": 1721425,
 "arxiv_eprints": [
 {
@@ -3082,17 +4232,38 @@
 "title": "A pattern recognition algorithm for quantum annealers"
 }
 ],
-"earliest_date": "2019-02-21"
+"earliest_date": "2019-02-21",
+"areas": [
+"tracking"
+]
 },
 {
-"citation_count": 164,
+"citation_count": 18,
+"control_number": 3134672,
+"titles": [
+{
+"source": "MDPI",
+"title": "Adiabatic Quantum Computation Applied to Deep Learning Networks"
+}
+],
+"earliest_date": "2018-05-18",
+"areas": [
+"neutrino physics"
+]
+},
+{
+"citation_count": 165,
 "control_number": 1631446,
 "titles": [
 {
 "title": "Solving a Higgs optimization problem with quantum annealing for machine learning"
 }
 ],
-"earliest_date": "2017-10-18"
+"earliest_date": "2017-10-18",
+"areas": [
+"event classification",
+"neutrino physics"
+]
 },
 {
 "citation_count": 0,
@@ -3103,7 +4274,10 @@
 "title": "Quantum Invertible Neural Networks for Fast Calorimetry as Quantum Generative Model with high interpretability at Future Colliders"
 }
 ],
-"earliest_date": "2026-10-21"
+"earliest_date": "2026-10-21",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 1,
@@ -3126,7 +4300,10 @@
 "value": "2609.23050"
 }
 ],
-"earliest_date": "2026-09-19"
+"earliest_date": "2026-09-19",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 1,
@@ -3137,10 +4314,13 @@
 "title": "Visualization and Interpretation of Multivariate Distributions with QGANs"
 }
 ],
-"earliest_date": "2026-05-29"
+"earliest_date": "2026-05-29",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
-"citation_count": 5,
+"citation_count": 10,
 "control_number": 3161969,
 "titles": [
 {
@@ -3156,7 +4336,10 @@
 "value": "2605.27735"
 }
 ],
-"earliest_date": "2026-05-26"
+"earliest_date": "2026-05-26",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 2,
@@ -3176,7 +4359,10 @@
 "value": "2605.16044"
 }
 ],
-"earliest_date": "2026-05-15"
+"earliest_date": "2026-05-15",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 3,
@@ -3197,7 +4383,10 @@
 "value": "2601.05036"
 }
 ],
-"earliest_date": "2026-01-08"
+"earliest_date": "2026-01-08",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 1,
@@ -3211,10 +4400,14 @@
 "title": "Quantum Generative Modeling for Calorimeter Simulations in Noisy Quantum Device"
 }
 ],
-"earliest_date": "2025-11-12"
+"earliest_date": "2025-11-12",
+"areas": [
+"detector simulation (generative)",
+"trigger, calibration and reconstruction"
+]
 },
 {
-"citation_count": 12,
+"citation_count": 13,
 "control_number": 2902214,
 "arxiv_eprints": [
 {
@@ -3235,7 +4428,10 @@
 "title": "Quantum Chebyshev Probabilistic Models for Fragmentation Functions"
 }
 ],
-"earliest_date": "2025-03-20"
+"earliest_date": "2025-03-20",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 1,
@@ -3255,7 +4451,35 @@
 "value": "2503.05044"
 }
 ],
-"earliest_date": "2025-03-06"
+"earliest_date": "2025-03-06",
+"areas": [
+"detector simulation (generative)",
+"jet images and transformers"
+]
+},
+{
+"citation_count": 7,
+"control_number": 2669922,
+"titles": [
+{
+"source": "arXiv",
+"title": "Quantum state preparation of gravitational waves"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"gr-qc"
+],
+"value": "2306.11073"
+}
+],
+"earliest_date": "2023-06-19",
+"areas": [
+"detector simulation (generative)",
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 9,
@@ -3279,7 +4503,10 @@
 "title": "A Full Quantum Generative Adversarial Network Model for High Energy Physics Simulations"
 }
 ],
-"earliest_date": "2023-05-12"
+"earliest_date": "2023-05-12",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 18,
@@ -3303,7 +4530,11 @@
 "title": "Quantum Generative Adversarial Networks For Anomaly Detection In High Energy Physics"
 }
 ],
-"earliest_date": "2023-04-27"
+"earliest_date": "2023-04-27",
+"areas": [
+"anomaly detection",
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 0,
@@ -3322,7 +4553,10 @@
 "title": "Deep learning and quantum generative models for high energy physics calorimeter simulations"
 }
 ],
-"earliest_date": "2023-04-19"
+"earliest_date": "2023-04-19",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 1,
@@ -3333,7 +4567,11 @@
 "title": "Quantum Angle Generator for Image Generation"
 }
 ],
-"earliest_date": "2022-12"
+"earliest_date": "2022-12",
+"areas": [
+"detector simulation (generative)",
+"quantum data and learning quantum systems"
+]
 },
 {
 "citation_count": 23,
@@ -3357,10 +4595,13 @@
 "title": "Impact of quantum noise on the training of quantum Generative Adversarial Networks"
 }
 ],
-"earliest_date": "2022-03-02"
+"earliest_date": "2022-03-02",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
-"citation_count": 67,
+"citation_count": 69,
 "control_number": 1944902,
 "arxiv_eprints": [
 {
@@ -3382,7 +4623,11 @@
 "title": "Style-based quantum generative adversarial networks for Monte Carlo events"
 }
 ],
-"earliest_date": "2021-10-13"
+"earliest_date": "2021-10-13",
+"areas": [
+"detector simulation (generative)",
+"scattering, parton showers and event generators"
+]
 },
 {
 "citation_count": 11,
@@ -3402,7 +4647,11 @@
 "value": "2101.11132"
 }
 ],
-"earliest_date": "2021-01-26"
+"earliest_date": "2021-01-26",
+"areas": [
+"detector simulation (generative)",
+"accelerators and beams"
+]
 },
 {
 "citation_count": 0,
@@ -3421,7 +4670,34 @@
 "value": "2611.17886"
 }
 ],
-"earliest_date": "2026-11-13"
+"earliest_date": "2026-11-13",
+"areas": [
+"reviews and roadmaps"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3205476,
+"titles": [
+{
+"source": "arXiv",
+"title": "From IceCube to IT-Sphere: A Hybrid Quantum-Classical GNN for Banking IT Root Cause Analysis"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"cs.LG"
+],
+"value": "2609.22822"
+}
+],
+"earliest_date": "2026-09-19",
+"areas": [
+"neutrino physics",
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 0,
@@ -3440,7 +4716,8 @@
 "value": "2605.18416"
 }
 ],
-"earliest_date": "2026-05-18"
+"earliest_date": "2026-05-18",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -3454,7 +4731,11 @@
 "title": "INTERPRETABLE MACHINE LEARNING ALGORITHMS FOR HIGH ENERGY AND ASTRO-PHYSICS"
 }
 ],
-"earliest_date": "2025-08"
+"earliest_date": "2025-08",
+"areas": [
+"anomaly detection",
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 5,
@@ -3480,7 +4761,10 @@
 "title": "Guided Graph Compression for Quantum Graph Neural Networks"
 }
 ],
-"earliest_date": "2025-06-11"
+"earliest_date": "2025-06-11",
+"areas": [
+"flavour and jet tagging"
+]
 },
 {
 "citation_count": 0,
@@ -3491,7 +4775,11 @@
 "title": "Charged particle tracking with quantum graph neural networks"
 }
 ],
-"earliest_date": "2024-12-17"
+"earliest_date": "2024-12-17",
+"areas": [
+"tracking",
+"accelerators and beams"
+]
 },
 {
 "citation_count": 3,
@@ -3513,10 +4801,13 @@
 "value": "2411.15315"
 }
 ],
-"earliest_date": "2024-11-22"
+"earliest_date": "2024-11-22",
+"areas": [
+"flavour and jet tagging"
+]
 },
 {
-"citation_count": 10,
+"citation_count": 9,
 "control_number": 2817817,
 "titles": [
 {
@@ -3533,7 +4824,10 @@
 "value": "2408.06524"
 }
 ],
-"earliest_date": "2024-08-12"
+"earliest_date": "2024-08-12",
+"areas": [
+"reviews and roadmaps"
+]
 },
 {
 "citation_count": 0,
@@ -3544,10 +4838,13 @@
 "title": "Quantum algorithms for charged particle track reconstruction in the LUXE experiment"
 }
 ],
-"earliest_date": "2023-12-14"
+"earliest_date": "2023-12-14",
+"areas": [
+"tracking"
+]
 },
 {
-"citation_count": 19,
+"citation_count": 20,
 "control_number": 2728744,
 "arxiv_eprints": [
 {
@@ -3570,10 +4867,13 @@
 "title": "A Comparison Between Invariant and Equivariant Classical and Quantum Graph Neural Networks"
 }
 ],
-"earliest_date": "2023-11-30"
+"earliest_date": "2023-11-30",
+"areas": [
+"flavour and jet tagging"
+]
 },
 {
-"citation_count": 23,
+"citation_count": 24,
 "control_number": 2648824,
 "arxiv_eprints": [
 {
@@ -3595,7 +4895,10 @@
 "title": "Quantum algorithms for charged particle track reconstruction in the LUXE experiment"
 }
 ],
-"earliest_date": "2023-04-04"
+"earliest_date": "2023-04-04",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 4,
@@ -3606,7 +4909,10 @@
 "title": "Embedding of particle tracking data using hybrid quantum-classical neural networks"
 }
 ],
-"earliest_date": "2021"
+"earliest_date": "2021",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 6,
@@ -3625,7 +4931,10 @@
 "value": "2012.01379"
 }
 ],
-"earliest_date": "2020-12-02"
+"earliest_date": "2020-12-02",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 12,
@@ -3644,7 +4953,10 @@
 "title": "A Quantum Graph Neural Network Approach to Particle Track Reconstruction"
 }
 ],
-"earliest_date": "2020-07-14"
+"earliest_date": "2020-07-14",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 0,
@@ -3655,7 +4967,8 @@
 "title": "Remaining Useful Life Estimation of Aircraft Engines Using Siamese Attention-Augmented Quantum Convolutional Neural Networks"
 }
 ],
-"earliest_date": "2024-04-12"
+"earliest_date": "2024-04-12",
+"areas": []
 },
 {
 "citation_count": 0,
@@ -3675,7 +4988,11 @@
 "value": "2611.26364"
 }
 ],
-"earliest_date": "2026-11-19"
+"earliest_date": "2026-11-19",
+"areas": [
+"event classification",
+"anomaly detection"
+]
 },
 {
 "citation_count": 115,
@@ -3699,10 +5016,13 @@
 "title": "Anomaly detection in high-energy physics using a quantum autoencoder"
 }
 ],
-"earliest_date": "2021-12-09"
+"earliest_date": "2021-12-09",
+"areas": [
+"anomaly detection"
+]
 },
 {
-"citation_count": 0,
+"citation_count": 1,
 "control_number": 3214450,
 "titles": [
 {
@@ -3719,10 +5039,15 @@
 "value": "2610.17351"
 }
 ],
-"earliest_date": "2026-10-12"
+"earliest_date": "2026-10-12",
+"areas": [
+"event classification",
+"flavour and jet tagging",
+"jet images and transformers"
+]
 },
 {
-"citation_count": 0,
+"citation_count": 1,
 "control_number": 3228609,
 "titles": [
 {
@@ -3742,27 +5067,122 @@
 "value": "2611.17354"
 }
 ],
-"earliest_date": "2026-10-11"
+"earliest_date": "2026-10-11",
+"areas": [
+"detector simulation (generative)",
+"trigger, calibration and reconstruction"
+]
 },
 {
 "citation_count": 0,
-"control_number": 3205148,
+"control_number": 3189829,
+"titles": [
+{
+"source": "IOP",
+"title": "Resonant field-assisted dark sector production in relativistic atomic beams: probing vacuum structure via free electron lasers"
+}
+],
+"earliest_date": "2026-08-04",
+"areas": [
+"dark matter and axions",
+"accelerators and beams",
+"trigger, calibration and reconstruction"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3188796,
+"titles": [
+{
+"source": "Surrey U.",
+"title": "Learning Efficient Circuits for Hamiltonian Simulation"
+}
+],
+"earliest_date": "2026-07-31",
+"areas": [
+"lattice gauge theory and QFT dynamics",
+"nuclear physics"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3185790,
+"titles": [
+{
+"source": "Siena U.",
+"title": "New Perspectives on Quantum Technologies: Progress on Quantum Sensing and Quantum Computation"
+}
+],
+"earliest_date": "2026-07-21",
+"areas": [
+"dark matter and axions"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3180912,
 "titles": [
 {
 "source": "arXiv",
-"title": "Hybrid quantum-classical attention for histopathology-based molecular profiling in data-limited cancers"
+"title": "Machine learning development for quantum computing and neutrino physics"
 }
 ],
 "arxiv_eprints": [
 {
 "categories": [
-"quant-ph",
-"q-bio.GN"
+"quant-ph"
 ],
-"value": "2609.21115"
+"value": "2607.13699"
 }
 ],
-"earliest_date": "2026-09-17"
+"earliest_date": "2026-07-15",
+"areas": [
+"neutrino physics"
+]
+},
+{
+"citation_count": 6,
+"control_number": 3151146,
+"arxiv_eprints": [
+{
+"categories": [
+"hep-ph",
+"astro-ph.HE",
+"astro-ph.SR",
+"nucl-th",
+"quant-ph"
+],
+"value": "2605.01099"
+}
+],
+"titles": [
+{
+"source": "APS",
+"title": "Three-flavor supernova neutrino simulation using a hybrid quantum-classical algorithm with qutrits"
+},
+{
+"source": "arXiv",
+"title": "Three-flavor supernova neutrino simulation using a hybrid quantum-classical algorithm with qutrits"
+}
+],
+"earliest_date": "2026-05-01",
+"areas": [
+"neutrino physics"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3146750,
+"titles": [
+{
+"source": "Springer",
+"title": "A hybrid quantum-classical deep learning approach for gravitational wave detection"
+}
+],
+"earliest_date": "2026-04-15",
+"areas": [
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 1,
@@ -3782,28 +5202,8 @@
 "value": "2603.15515"
 }
 ],
-"earliest_date": "2026-03-16"
-},
-{
-"citation_count": 1,
-"control_number": 3123572,
-"titles": [
-{
-"source": "arXiv",
-"title": "Coherent Quantum Evaluation of Collider Amplitudes for Effective Field Theory Constraints"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"hep-ph",
-"hep-ex",
-"quant-ph"
-],
-"value": "2602.21311"
-}
-],
-"earliest_date": "2026-02-24"
+"earliest_date": "2026-03-16",
+"areas": []
 },
 {
 "citation_count": 1,
@@ -3823,30 +5223,13 @@
 "value": "2601.03953"
 }
 ],
-"earliest_date": "2026-01-07"
+"earliest_date": "2026-01-07",
+"areas": [
+"scattering, parton showers and event generators"
+]
 },
 {
-"citation_count": 0,
-"control_number": 2958992,
-"titles": [
-{
-"source": "arXiv",
-"title": "Proton-proton scattering on a quantum computer"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"nucl-th",
-"quant-ph"
-],
-"value": "2508.07986"
-}
-],
-"earliest_date": "2025-08-11"
-},
-{
-"citation_count": 14,
+"citation_count": 15,
 "control_number": 2938776,
 "arxiv_eprints": [
 {
@@ -3871,7 +5254,25 @@
 "title": "Unlocking Multi-Dimensional Integration with Quantum Adaptive Importance Sampling"
 }
 ],
-"earliest_date": "2025-06-24"
+"earliest_date": "2025-06-24",
+"areas": [
+"scattering, parton showers and event generators"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2924732,
+"titles": [
+{
+"source": "Trento U.",
+"title": "Quantum computing for biophysical and optimization problems"
+}
+],
+"earliest_date": "2025-05-07",
+"areas": [
+"lattice gauge theory and QFT dynamics",
+"reviews and roadmaps"
+]
 },
 {
 "citation_count": 5,
@@ -3903,10 +5304,25 @@
 "title": "Hybrid Quantum Recurrent Neural Network For Remaining Useful Life Prediction"
 }
 ],
-"earliest_date": "2025-04-29"
+"earliest_date": "2025-04-29",
+"areas": []
 },
 {
-"citation_count": 5,
+"citation_count": 0,
+"control_number": 3155861,
+"titles": [
+{
+"source": "U. Hamburg (main)",
+"title": "Numerically Optimized Control of Analogue Physical Systems"
+}
+],
+"earliest_date": "2025",
+"areas": [
+"astroparticle, cosmology, gravitational waves"
+]
+},
+{
+"citation_count": 4,
 "control_number": 2850199,
 "titles": [
 {
@@ -3925,7 +5341,10 @@
 "value": "2411.13520"
 }
 ],
-"earliest_date": "2024-11-20"
+"earliest_date": "2024-11-20",
+"areas": [
+"jet images and transformers"
+]
 },
 {
 "citation_count": 6,
@@ -3949,7 +5368,10 @@
 "title": "Hybrid quantum-classical approach for combinatorial problems at hadron colliders"
 }
 ],
-"earliest_date": "2024-10-29"
+"earliest_date": "2024-10-29",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 5,
@@ -3969,7 +5391,11 @@
 "value": "2410.12650"
 }
 ],
-"earliest_date": "2024-10-16"
+"earliest_date": "2024-10-16",
+"areas": [
+"detector simulation (generative)",
+"neutrino physics"
+]
 },
 {
 "citation_count": 2,
@@ -3980,7 +5406,27 @@
 "title": "Distributed hybrid quantum-classical performance prediction for hyperparameter optimization"
 }
 ],
-"earliest_date": "2024-09-14"
+"earliest_date": "2024-09-14",
+"areas": []
+},
+{
+"citation_count": 0,
+"control_number": 2827369,
+"titles": [
+{
+"source": "OpenAIRE",
+"title": "Noisy Bayesian Optimization of Variational Quantum Eigensolvers"
+},
+{
+"source": "Humboldt U., Berlin",
+"title": "Noisy Bayesian Optimization of Variational Quantum Eigensolvers"
+}
+],
+"earliest_date": "2024-08-21",
+"areas": [
+"lattice gauge theory and QFT dynamics",
+"parton distributions"
+]
 },
 {
 "citation_count": 12,
@@ -4004,7 +5450,11 @@
 "title": "A Novel Quantum Realization of Jet Clustering in High-Energy Physics Experiments"
 }
 ],
-"earliest_date": "2024-07-12"
+"earliest_date": "2024-07-12",
+"areas": [
+"event classification",
+"jet clustering"
+]
 },
 {
 "citation_count": 18,
@@ -4029,7 +5479,11 @@
 "title": "Quantum Vision Transformers for Quark-Gluon Classification"
 }
 ],
-"earliest_date": "2024-05-13"
+"earliest_date": "2024-05-13",
+"areas": [
+"flavour and jet tagging",
+"jet images and transformers"
+]
 },
 {
 "citation_count": 0,
@@ -4044,7 +5498,12 @@
 "title": "Quantum Approximate Optimization Algorithm and Variational Quantum Computing: from binary neural networks to ground state preparation"
 }
 ],
-"earliest_date": "2024-04-09"
+"earliest_date": "2024-04-09",
+"areas": [
+"lattice gauge theory and QFT dynamics",
+"quantum data and learning quantum systems",
+"reviews and roadmaps"
+]
 },
 {
 "citation_count": 1,
@@ -4071,7 +5530,25 @@
 "title": "Quantum-classical simulation of quantum field theory by quantum circuit learning"
 }
 ],
-"earliest_date": "2023-11-27"
+"earliest_date": "2023-11-27",
+"areas": [
+"lattice gauge theory and QFT dynamics"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2760297,
+"titles": [
+{
+"source": "Cyprus U.",
+"title": "Bayesian Optimization of Variational Quantum Eigensolvers"
+}
+],
+"earliest_date": "2023",
+"areas": [
+"lattice gauge theory and QFT dynamics",
+"parton distributions"
+]
 },
 {
 "citation_count": 1,
@@ -4092,7 +5569,10 @@
 "value": "2210.13021"
 }
 ],
-"earliest_date": "2022-10-24"
+"earliest_date": "2022-10-24",
+"areas": [
+"tracking"
+]
 },
 {
 "citation_count": 28,
@@ -4119,7 +5599,66 @@
 "title": "Quantum computing quantum Monte Carlo algorithm"
 }
 ],
-"earliest_date": "2022-06-21"
+"earliest_date": "2022-06-21",
+"areas": [
+"quantum data and learning quantum systems",
+"reviews and roadmaps"
+]
+},
+{
+"citation_count": 13,
+"control_number": 2065509,
+"arxiv_eprints": [
+{
+"categories": [
+"astro-ph.CO"
+],
+"value": "2204.04877"
+}
+],
+"titles": [
+{
+"source": "Springer",
+"title": "Gravitational instability with a dark matter background: exploring the different scenarios"
+},
+{
+"source": "arXiv",
+"title": "Gravitational instability with a dark matter background: Exploring the different scenarios"
+}
+],
+"earliest_date": "2022-04-11",
+"areas": [
+"neutrino physics",
+"dark matter and axions",
+"astroparticle, cosmology, gravitational waves"
+]
+},
+{
+"citation_count": 18,
+"control_number": 1981935,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"hep-lat"
+],
+"value": "2112.00426"
+}
+],
+"titles": [
+{
+"source": "SISSA",
+"title": "Noisy Bayesian optimization for variational quantum eigensolvers"
+},
+{
+"source": "arXiv",
+"title": "Noisy Bayesian optimization for variational quantum eigensolvers"
+}
+],
+"earliest_date": "2021-12-01",
+"areas": [
+"lattice gauge theory and QFT dynamics"
+]
 },
 {
 "citation_count": 59,
@@ -4143,18 +5682,38 @@
 "title": "Hybrid Quantum Classical Graph Neural Networks for Particle Track Reconstruction"
 }
 ],
-"earliest_date": "2021-09-26"
+"earliest_date": "2021-09-26",
+"areas": [
+"tracking"
+]
 },
 {
-"citation_count": 0,
-"control_number": 3162786,
-"titles": [
+"citation_count": 26,
+"control_number": 1841374,
+"arxiv_eprints": [
 {
-"source": "oatd.org",
-"title": "Entanglement complexity of quantum states, dynamics and quantum computation"
+"categories": [
+"astro-ph.CO",
+"quant-ph"
+],
+"value": "2101.05821"
 }
 ],
-"earliest_date": "2019"
+"titles": [
+{
+"source": "IOP",
+"title": "Towards Cosmological Simulations of Dark Matter on Quantum Computers"
+},
+{
+"source": "arXiv",
+"title": "Towards Cosmological Simulations of Dark Matter on Quantum Computers"
+}
+],
+"earliest_date": "2021-01-14",
+"areas": [
+"dark matter and axions",
+"astroparticle, cosmology, gravitational waves"
+]
 },
 {
 "citation_count": 1,
@@ -4165,7 +5724,10 @@
 "title": "Modified Layerwise Learning for Data Re-uploading Classifier in High-Energy Physics Event Classification"
 }
 ],
-"earliest_date": "2021-10"
+"earliest_date": "2021-10",
+"areas": [
+"event classification"
+]
 },
 {
 "citation_count": 2,
@@ -4176,7 +5738,11 @@
 "title": "Measurements With A Quantum Vision Transformer: A Naive Approach"
 }
 ],
-"earliest_date": "2024"
+"earliest_date": "2024",
+"areas": [
+"flavour and jet tagging",
+"jet images and transformers"
+]
 },
 {
 "citation_count": 7,
@@ -4200,7 +5766,10 @@
 "title": "Running the Dual-PQC GAN on noisy simulators and real quantum hardware"
 }
 ],
-"earliest_date": "2022-05-30"
+"earliest_date": "2022-05-30",
+"areas": [
+"detector simulation (generative)"
+]
 },
 {
 "citation_count": 4,
@@ -4223,7 +5792,8 @@
 "title": "qLUE: A Quantum Clustering Algorithm for Multi- Dimensional Datasets"
 }
 ],
-"earliest_date": "2024-06-29"
+"earliest_date": "2024-06-29",
+"areas": []
 },
 {
 "citation_count": 40,
@@ -4248,7 +5818,879 @@
 "title": "Quantum clustering and jet reconstruction at the LHC"
 }
 ],
-"earliest_date": "2022-04-13"
+"earliest_date": "2022-04-13",
+"areas": [
+"jet clustering"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3225480,
+"titles": [
+{
+"source": "arXiv",
+"title": "Quantum Fourier integration of decay rates at next-to-leading order"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"hep-ph",
+"quant-ph"
+],
+"value": "2611.08204"
+}
+],
+"earliest_date": "2026-11-05",
+"areas": []
+},
+{
+"citation_count": 1,
+"control_number": 3177250,
+"titles": [
+{
+"source": "Elsevier Ltd",
+"title": "Exploring the bottomonium mass spectrum from classical and quantum neural networks"
+},
+{
+"source": "CrossRef",
+"title": "Exploring the bottomonium mass spectrum from classical and quantum neural networks"
+}
+],
+"earliest_date": "2026-05-11",
+"areas": [
+"lattice gauge theory and QFT dynamics"
+]
+},
+{
+"citation_count": 3,
+"control_number": 3068509,
+"titles": [
+{
+"source": "arXiv",
+"title": "QuInt-Net: Learning Functions with Sharp Features Using Quantum Neural Networks"
+},
+{
+"source": "arXiv",
+"title": "Quantum Integration Networks for Efficient Monte Carlo in High-Energy Physics"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"hep-ph"
+],
+"value": "2510.10501"
+}
+],
+"earliest_date": "2025-10-12",
+"areas": []
+},
+{
+"citation_count": 5,
+"control_number": 2970047,
+"arxiv_eprints": [
+{
+"categories": [
+"gr-qc",
+"astro-ph.CO",
+"astro-ph.IM",
+"physics.data-an"
+],
+"value": "2509.12929"
+}
+],
+"titles": [
+{
+"source": "IOP",
+"title": "Quantum computing tools for fast detection of gravitational waves in the context of LISA space mission"
+},
+{
+"source": "arXiv",
+"title": "Quantum Computing Tools for Fast Detection of Gravitational Waves in the Context of LISA Space Mission"
+}
+],
+"earliest_date": "2025-09-16",
+"areas": [
+"astroparticle, cosmology, gravitational waves"
+]
+},
+{
+"citation_count": 12,
+"control_number": 2902440,
+"titles": [
+{
+"source": "IEEE",
+"title": "Federated Quantum-Train Long Short-Term Memory for Gravitational Wave Signal"
+},
+{
+"source": "arXiv",
+"title": "Federated Quantum-Train Long Short-Term Memory for Gravitational Wave Signal"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph"
+],
+"value": "2503.16049"
+}
+],
+"earliest_date": "2025-03-20",
+"areas": [
+"astroparticle, cosmology, gravitational waves"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2829436,
+"titles": [
+{
+"source": "oatd.org",
+"title": "Novel Quantum Algorithms for Noisy Intermediate-Scale Quantum (NISQ) Devices"
+},
+{
+"source": "U. Tennessee, Knoxville",
+"title": "Novel Quantum Algorithms for Noisy Intermediate-Scale Quantum (NISQ) Devices"
+}
+],
+"earliest_date": "2024",
+"areas": [
+"neutrino physics",
+"astroparticle, cosmology, gravitational waves",
+"quantum data and learning quantum systems"
+]
+},
+{
+"citation_count": 11,
+"control_number": 2636778,
+"arxiv_eprints": [
+{
+"categories": [
+"hep-ph",
+"cs.AI",
+"cs.LG",
+"quant-ph"
+],
+"value": "2302.12906"
+}
+],
+"titles": [
+{
+"source": "SciPost Fundation",
+"title": "Generative invertible quantum neural networks"
+},
+{
+"source": "arXiv",
+"title": "Generative Invertible Quantum Neural Networks"
+}
+],
+"earliest_date": "2023-02-24",
+"areas": [
+"detector simulation (generative)"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2633486,
+"titles": [
+{
+"source": "IOP",
+"title": "Generating muonic force carriers events with classical and quantum neural networks"
+}
+],
+"earliest_date": "2023",
+"areas": [
+"detector simulation (generative)"
+]
+},
+{
+"citation_count": 19,
+"control_number": 2753918,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"cs.LG",
+"hep-ph",
+"stat.ML"
+],
+"value": "2402.00776"
+}
+],
+"titles": [
+{
+"source": "MDPI",
+"title": "Hybrid Quantum Vision Transformers for Event Classification in High Energy Physics"
+},
+{
+"source": "arXiv",
+"title": "Hybrid Quantum Vision Transformers for Event Classification in High Energy Physics"
+}
+],
+"earliest_date": "2024-02-01",
+"areas": [
+"event classification",
+"jet images and transformers"
+]
+},
+{
+"citation_count": 31,
+"control_number": 1854278,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"cs.LG"
+],
+"value": "2103.15470"
+}
+],
+"titles": [
+{
+"source": "EDP Sciences",
+"title": "Dual-Parameterized Quantum Circuit GAN Model in High Energy Physics"
+},
+{
+"source": "arXiv",
+"title": "Dual-Parameterized Quantum Circuit GAN Model in High Energy Physics"
+}
+],
+"earliest_date": "2021-03-29",
+"areas": [
+"detector simulation (generative)"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3086974,
+"titles": [
+{
+"source": "U. Waterloo (main)",
+"title": "Machine learning for quantum sensing"
+}
+],
+"earliest_date": "2025-11-18",
+"areas": [
+"dark matter and axions",
+"astroparticle, cosmology, gravitational waves",
+"reviews and roadmaps"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3069443,
+"titles": [
+{
+"source": "UNITesi",
+"title": "Machine learning and quantum computing"
+},
+{
+"source": "Rome U.",
+"title": "Machine learning and quantum computing"
+}
+],
+"earliest_date": "2025-09-25",
+"areas": [
+"anomaly detection",
+"detector simulation (generative)",
+"trigger, calibration and reconstruction",
+"quantum data and learning quantum systems"
+]
+},
+{
+"citation_count": 11,
+"control_number": 2735940,
+"titles": [
+{
+"source": "arXiv",
+"title": "Symmetric derivatives of parametrized quantum circuits"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph"
+],
+"value": "2312.06752"
+}
+],
+"earliest_date": "2023-12-11",
+"areas": [
+"lattice gauge theory and QFT dynamics"
+]
+},
+{
+"citation_count": 4,
+"control_number": 3204930,
+"titles": [
+{
+"source": "arXiv",
+"title": "A quantum representation of $\u03c0$ fragmentation functions through variational quantum circuits"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"hep-ph",
+"quant-ph"
+],
+"value": "2609.20557"
+}
+],
+"earliest_date": "2026-09-17",
+"areas": []
+},
+{
+"citation_count": 1,
+"control_number": 3164687,
+"titles": [
+{
+"source": "arXiv",
+"title": "QUIVER: Quantum-Informed Views for Enhanced Representations in Large ML Models"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"cs.LG",
+"hep-ex",
+"physics.atom-ph",
+"quant-ph"
+],
+"value": "2606.02785"
+}
+],
+"earliest_date": "2026-06-01",
+"areas": []
+},
+{
+"citation_count": 1,
+"control_number": 2863875,
+"titles": [
+{
+"source": "arXiv",
+"title": "Quantum Diffusion Model for Quark and Gluon Jet Generation"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"cs.LG",
+"hep-ph"
+],
+"value": "2412.21082"
+}
+],
+"earliest_date": "2024-12-30",
+"areas": [
+"detector simulation (generative)"
+]
+},
+{
+"citation_count": 2,
+"control_number": 2797801,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"cs.LG"
+],
+"value": "2406.08591"
+}
+],
+"titles": [
+{
+"source": "Springer",
+"title": "MEMO-QCD: quantum density estimation through memetic optimisation for quantum circuit design"
+},
+{
+"source": "arXiv",
+"title": "MEMO-QCD: Quantum Density Estimation through Memetic Optimisation for Quantum Circuit Design"
+}
+],
+"earliest_date": "2024-06-12",
+"areas": []
+},
+{
+"citation_count": 17,
+"control_number": 2721082,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"hep-ph"
+],
+"value": "2311.05680"
+}
+],
+"titles": [
+{
+"source": "APS",
+"title": "Real-time error mitigation for variational optimization on quantum hardware"
+},
+{
+"source": "arXiv",
+"title": "Real-time error mitigation for variational optimization on quantum hardware"
+}
+],
+"earliest_date": "2023-11-09",
+"areas": [
+"parton distributions"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3248149,
+"titles": [
+{
+"source": "arXiv",
+"title": "Classical and quantum feature maps as implicit integrators for non-global logarithms"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"hep-ph",
+"physics.comp-ph"
+],
+"value": "2612.41224"
+}
+],
+"earliest_date": "2026-12-24",
+"areas": []
+},
+{
+"citation_count": 1,
+"control_number": 3099528,
+"titles": [
+{
+"source": "IOP",
+"title": "Comparison of deep neural networks and variational quantum circuits for quark-gluon jet classification"
+}
+],
+"earliest_date": "2025-12-12",
+"areas": [
+"flavour and jet tagging"
+]
+},
+{
+"citation_count": 5,
+"control_number": 2832625,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph"
+],
+"value": "2409.16194"
+}
+],
+"titles": [
+{
+"source": "IOP",
+"title": "Preparing ground and excited states using adiabatic CoVaR"
+},
+{
+"source": "arXiv",
+"title": "Preparing Ground and Excited States Using Adiabatic CoVaR"
+}
+],
+"earliest_date": "2024-09-24",
+"areas": []
+},
+{
+"citation_count": 3,
+"control_number": 2785213,
+"titles": [
+{
+"source": "EDP Sciences",
+"title": "Co-Design of Quantum Hardware and Algorithms in Nuclear and High Energy Physics"
+}
+],
+"earliest_date": "2024",
+"areas": [
+"event classification",
+"reviews and roadmaps"
+]
+},
+{
+"citation_count": 7,
+"control_number": 2727458,
+"titles": [
+{
+"source": "arXiv",
+"title": "Quantum Metric Learning for New Physics Searches at the LHC"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"hep-ph"
+],
+"value": "2311.16866"
+}
+],
+"earliest_date": "2023-11-28",
+"areas": [
+"event classification",
+"flavour and jet tagging"
+]
+},
+{
+"citation_count": 80,
+"control_number": 1834151,
+"arxiv_eprints": [
+{
+"categories": [
+"hep-ph",
+"hep-ex",
+"quant-ph"
+],
+"value": "2011.13934"
+}
+],
+"titles": [
+{
+"source": "arXiv",
+"title": "Determining the proton content with a quantum computer"
+}
+],
+"earliest_date": "2020-11-27",
+"areas": [
+"parton distributions"
+]
+},
+{
+"citation_count": 17,
+"control_number": 2841957,
+"titles": [
+{
+"source": "arXiv",
+"title": "Learning to generate high-dimensional distributions with low-dimensional quantum Boltzmann machines"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"physics.comp-ph"
+],
+"value": "2410.16363"
+}
+],
+"earliest_date": "2024-10-21",
+"areas": []
+},
+{
+"citation_count": 31,
+"control_number": 2082807,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"cs.LG",
+"hep-ex"
+],
+"value": "2205.07674"
+}
+],
+"titles": [
+{
+"source": "APS",
+"title": "Conditional Born machine for Monte Carlo event generation"
+},
+{
+"source": "arXiv",
+"title": "Conditional Born machine for Monte Carlo event generation"
+},
+{
+"source": "arXiv",
+"title": "Conditional Born machine for Monte Carlo events generation"
+}
+],
+"earliest_date": "2022-05-16",
+"areas": [
+"detector simulation (generative)",
+"scattering, parton showers and event generators",
+"dark matter and axions"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3193834,
+"titles": [
+{
+"source": "Barcelona, Autonoma U.",
+"title": "Machine learning development for quantum computing and neutrino physics"
+}
+],
+"earliest_date": "2026-07-10",
+"areas": [
+"neutrino physics"
+]
+},
+{
+"citation_count": 7,
+"control_number": 3070428,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"hep-ex",
+"hep-ph"
+],
+"value": "2510.13994"
+}
+],
+"titles": [
+{
+"source": "Springer",
+"title": "Continuous-variable photonic quantum extreme learning machines for fast collider-data selection"
+},
+{
+"source": "arXiv",
+"title": "Continuous-variable photonic quantum extreme learning machines for fast collider-data selection"
+}
+],
+"earliest_date": "2025-10-15",
+"areas": [
+"flavour and jet tagging",
+"trigger, calibration and reconstruction"
+]
+},
+{
+"citation_count": 0,
+"control_number": 3065404,
+"titles": [
+{
+"source": "EDP Sciences",
+"title": "Quantum-Assisted Generative AI for Simulation of the Calorimeter Response"
+}
+],
+"earliest_date": "2025",
+"areas": [
+"detector simulation (generative)"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2856897,
+"titles": [
+{
+"source": "arXiv",
+"title": "Zephyr quantum-assisted hierarchical Calo4pQVAE for particle-calorimeter interactions"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"cs.LG",
+"cs.AI",
+"hep-ph",
+"physics.comp-ph",
+"quant-ph"
+],
+"value": "2412.04677"
+}
+],
+"earliest_date": "2024-12-05",
+"areas": [
+"detector simulation (generative)"
+]
+},
+{
+"citation_count": 13,
+"control_number": 2843890,
+"arxiv_eprints": [
+{
+"categories": [
+"cs.LG",
+"cs.AI",
+"hep-ph",
+"physics.comp-ph",
+"physics.ins-det"
+],
+"value": "2410.22870"
+}
+],
+"titles": [
+{
+"source": "arXiv",
+"title": "Conditioned quantum-assisted deep generative surrogate for particle-calorimeter interactions"
+}
+],
+"earliest_date": "2024-10-30",
+"areas": [
+"detector simulation (generative)",
+"accelerators and beams"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2868229,
+"titles": [
+{
+"source": "IEEE",
+"title": "Calo4pQVAE: Quantum-Assisted 4-Partite VAE Surrogate for High Energy Particle-Calorimeter Interactions"
+}
+],
+"earliest_date": "2024-09-15",
+"areas": [
+"detector simulation (generative)"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2751647,
+"titles": [
+{
+"source": "SISSA",
+"title": "Assessing the potential of quantum annealers for track reconstruction at LUXE"
+}
+],
+"earliest_date": "2023-12-14",
+"areas": [
+"tracking"
+]
+},
+{
+"citation_count": 2,
+"control_number": 2646295,
+"arxiv_eprints": [
+{
+"categories": [
+"physics.data-an",
+"cs.LG"
+],
+"value": "2303.15053"
+}
+],
+"titles": [
+{
+"source": "IOP",
+"title": "Hyperparameter optimization, quantum-assisted model performance prediction, and benchmarking of AI-based High Energy Physics workloads using HPC"
+},
+{
+"source": "arXiv",
+"title": "Hyperparameter optimization, quantum-assisted model performance prediction, and benchmarking of AI-based High Energy Physics workloads using HPC"
+}
+],
+"earliest_date": "2023-03-27",
+"areas": [
+"accelerators and beams"
+]
+},
+{
+"citation_count": 0,
+"control_number": 2036774,
+"titles": [
+{
+"source": "arXiv",
+"title": "Top quarks as a probe to quantum information"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"hep-ex"
+],
+"value": "2202.11347"
+}
+],
+"earliest_date": "2022-02-23",
+"areas": [
+"event classification"
+]
+},
+{
+"citation_count": 2,
+"control_number": 1984747,
+"arxiv_eprints": [
+{
+"categories": [
+"hep-lat",
+"cs.LG",
+"quant-ph"
+],
+"value": "2112.02120"
+}
+],
+"titles": [
+{
+"source": "SISSA",
+"title": "Prediction and compression of lattice QCD data using machine learning algorithms on quantum annealer"
+},
+{
+"source": "arXiv",
+"title": "Prediction and compression of lattice QCD data using machine learning algorithms on quantum annealer"
+}
+],
+"earliest_date": "2021-12-03",
+"areas": [
+"lattice gauge theory and QFT dynamics"
+]
+},
+{
+"citation_count": 12,
+"control_number": 1968730,
+"titles": [
+{
+"source": "arXiv",
+"title": "Leveraging Quantum Annealer to identify an Event-topology at High Energy Colliders"
+}
+],
+"arxiv_eprints": [
+{
+"categories": [
+"hep-ph",
+"hep-ex",
+"quant-ph"
+],
+"value": "2111.07806"
+}
+],
+"earliest_date": "2021-11-15",
+"areas": []
+},
+{
+"citation_count": 7,
+"control_number": 1765130,
+"arxiv_eprints": [
+{
+"categories": [
+"quant-ph",
+"hep-lat",
+"stat.ML"
+],
+"value": "1911.06267"
+}
+],
+"titles": [
+{
+"source": "arXiv",
+"title": "A regression algorithm for accelerated lattice QCD that exploits sparse inference on the D-Wave quantum annealer"
+}
+],
+"earliest_date": "2019-11-14",
+"areas": [
+"lattice gauge theory and QFT dynamics"
+]
+},
+{
+"citation_count": 1,
+"control_number": 1836563,
+"titles": [
+{
+"title": "Search for Higgs Boson Production Beyond the Standard Model Using the Razor Kinematic Variables in pp Collisions at $\\sqrt {s}$ =8 TeV and Optimization of Higgs Boson Identification Using a Quantum Annealer"
+}
+],
+"earliest_date": "2016-10-05",
+"areas": [
+"event classification",
+"anomaly detection"
+]
 }
 ]
 }

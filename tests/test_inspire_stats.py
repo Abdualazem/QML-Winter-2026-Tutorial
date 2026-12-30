@@ -62,3 +62,24 @@ def test_plot_marks_snapshot_year():
     bars = fig.axes[0].patches
     assert bars[0].get_facecolor() != bars[1].get_facecolor()          # 2026 is drawn lighter: incomplete year
     assert any(t.get_text() == "to\nNov" for t in fig.axes[0].texts)
+
+
+def test_is_hep_new_areas():
+    nu = {"titles": [{"title": "Quantum neural networks for neutrino event reconstruction"}], "abstracts": []}
+    qkd = {"titles": [{"title": "Quantum kernels for key distribution between Alice and Bob"}], "abstracts": []}
+    assert st.is_hep(nu) and not st.is_hep(qkd)
+
+
+def test_plural_phrases_listed():
+    assert "quantum neural networks" in st.QML_PHRASES and "quantum kernels" in st.QML_PHRASES
+    assert st.phrase_query("quantum kernels") in st.QUERY
+    assert not set(st.SIM_PHRASES) & set(st.QML_PHRASES)
+
+
+def test_area_tags():
+    from lit_stats import areas
+    rec = {"titles": [{"title": "Quantum kernel anomaly detection for neutrino oscillations"}], "abstracts": []}
+    tags = areas.tag(rec)
+    assert "anomaly detection" in tags and "neutrino physics" in tags
+    assert "anomaly detection" in areas.COVERED and "neutrino physics" not in areas.COVERED
+    assert areas.tag({"titles": [{"title": "Nothing to see"}]}) == []

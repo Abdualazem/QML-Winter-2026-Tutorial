@@ -8,3 +8,10 @@
 - The first 6 columns are the variables used in the paper: `minDeltaR_y_j, DeltaPhi_yy, DeltaP_yy_jj, p_yy, e_yy, recoM_jj`.
 
 Load it with `from qmlhep.data import load_hep`.
+
+## Use and citation
+
+The samples are public and free to use. If you use them, please cite:
+
+> A. Fadol, Q. Sha, Y. Fang, Z. Li, S. Qian, Y. Xiao, *Application of quantum machine learning in a Higgs physics study
+> at the CEPC*, Int. J. Mod. Phys. A 39 (2024) 2450007, [arXiv:2209.12788](https://arxiv.org/abs/2209.12788).
