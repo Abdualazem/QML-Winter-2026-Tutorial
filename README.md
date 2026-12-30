@@ -47,7 +47,7 @@ $S$ = number of shots.
 | 04 | `04_variational_classifier` | PennyLane + PyTorch | train a variational quantum classifier; compare with an MLP and XGBoost over 3 seeds | 21, 34, 39 | 15 s |
 | 05 | `05_barren_plateaus` | PennyLane | parameter-shift rule by hand; barren plateaus for global and local costs | 21, 26, 27 | 45 s |
 | 06 | `06_kernel_concentration` | Qiskit | kernel concentration on real data, and the bandwidth fix | 25 | 10 s |
-| 07 | `07_literature_stats` | Python | count QML-for-HEP papers on INSPIRE and in the HEPML Living Review; which application areas the lecture leaves out | 46 (additional slides) | 2 s |
+| 07 | `07_literature_stats` | Python | count QML-for-HEP papers on INSPIRE and in the HEPML Living Review; which application areas the lecture leaves out | 44 | 2 s |
 
 Abbreviations: CEPC, Circular Electron Positron Collider; QSVM and SVM, (quantum) support vector machine;
 AUC, area under the ROC (receiver operating characteristic) curve; MLP, multilayer perceptron; QML, quantum machine
