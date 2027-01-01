@@ -41,13 +41,13 @@ $S$ = number of shots.
 | # | Notebook | Framework | What you do | Slides | Runtime* |
 |---|---|---|---|---|---|
 | 00 | `00_setup_check` | all | check the installation | none | 5 s |
-| 01 | `01_simulating_a_qc` | NumPy, PennyLane | write a state-vector simulator from scratch; the 2ⁿ memory wall; shot noise; noise | 24 (the rest is a recap of the earlier quantum-computing sessions) | 5 s |
+| 01 | `01_simulating_a_qc` | NumPy, PennyLane | write a state-vector simulator from scratch; the 2ⁿ memory wall; shot noise; noise | 23 (the rest is a recap of the earlier quantum-computing sessions) | 5 s |
 | 02 | `02_data_encoding` | PennyLane, Qiskit | basis, angle, amplitude and ZZ encodings of a CEPC event; cost of data loading; data re-uploading | 7–14 (Part 1) | 25 s |
-| 03 | `03_qsvm_vs_svm` | Qiskit | QSVM on CEPC e⁺e⁻→ZH against a classical SVM; kernel bandwidth; AUC against training size with error bars | 20, 25, 33, 39 | 65 s |
-| 04 | `04_variational_classifier` | PennyLane + PyTorch | train a variational quantum classifier; compare with an MLP and XGBoost over 3 seeds | 21, 34, 39 | 15 s |
-| 05 | `05_barren_plateaus` | PennyLane | parameter-shift rule by hand; barren plateaus for global and local costs | 21, 26, 27 | 45 s |
-| 06 | `06_kernel_concentration` | Qiskit | kernel concentration on real data, and the bandwidth fix | 25 | 10 s |
-| 07 | `07_literature_stats` | Python | count QML-for-HEP papers on INSPIRE and in the HEPML Living Review; which application areas the lecture leaves out | 44 | 2 s |
+| 03 | `03_qsvm_vs_svm` | Qiskit | QSVM on CEPC e⁺e⁻→ZH against a classical SVM; kernel bandwidth; AUC against training size with error bars | 19, 24, 31, 37 | 65 s |
+| 04 | `04_variational_classifier` | PennyLane + PyTorch | train a variational quantum classifier; compare with an MLP and XGBoost over 3 seeds | 20, 32, 37 | 15 s |
+| 05 | `05_barren_plateaus` | PennyLane | parameter-shift rule by hand; barren plateaus for global and local costs | 20, 25, 26 | 45 s |
+| 06 | `06_kernel_concentration` | Qiskit | kernel concentration on real data, and the bandwidth fix | 24 | 10 s |
+| 07 | `07_literature_stats` | Python | count QML-for-HEP papers on INSPIRE and in the HEPML Living Review; which application areas the lecture leaves out | 42 | 2 s |
 
 Abbreviations: CEPC, Circular Electron Positron Collider; QSVM and SVM, (quantum) support vector machine;
 AUC, area under the ROC (receiver operating characteristic) curve; MLP, multilayer perceptron; QML, quantum machine
@@ -66,7 +66,7 @@ solution.
 
 | Time | What |
 |---|---|
-| 0:00–1:15 | lecture (slides 1–44) |
+| 0:00–1:15 | lecture (slides 1–43) |
 | 1:15–1:30 | questions, break |
 | 1:30–1:35 | 00 setup check (the installation is done before the session) |
 | 1:35–1:55 | 02 encodings |

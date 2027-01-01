@@ -1,7 +1,7 @@
 """Tag an INSPIRE record with the HEP application areas named in its title and abstract.
 
 Each area is a list of word-boundary regular expressions; a record can get several areas, or none.
-`covered` says whether the lecture discusses the area (Part 3, slides 30-38). The tags are a first sort for
+`covered` says whether the lecture discusses the area (Part 3, slides 30-36). The tags are a first sort for
 reading, not a classification: check a sample by hand before quoting a number.
 """
 from __future__ import annotations
