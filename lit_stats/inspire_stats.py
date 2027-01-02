@@ -74,6 +74,27 @@ HEP_CONTEXT = [
 HEP_CONTEXT_CASE = ["LHC", "HL-LHC", "ATLAS", "CMS", "LHCb", "CEPC", "Belle", "TrackML", "LArTPC", "DUNE", "QCD",
                     "Standard Model", "quark", "quarks", "Higgs"]
 _HEP_RE = re.compile(r"\b(" + "|".join(re.escape(t) for t in HEP_CONTEXT) + r")\b", re.I)
+# "jet" also names aircraft engines ("jet-engine forecasting"); those mentions are removed before matching
+_NOT_HEP_RE = re.compile(r"\bjet[- ]engines?\b", re.I)
+
+# Records that pass the word filters but were found, by reading the abstract, not to be QML (or quantum computing)
+# applied to HEP: the HEP word has another meaning, or HEP appears only in a list of possible uses. Checked by hand on
+# the 2026-12-30 snapshot (all records without a HEP arXiv category, and the precision sample of notebook 07).
+EXCLUDE = {
+    1668149: "Dvali 2018: black-hole-like states described 'in the language of a quantum neural network'",
+    2945036: "'Entangled Threats': ATLAS is MITRE ATLAS, a catalogue of attacks on AI systems",
+    3079486: "start-up profile (Qilimanjaro); HEP only in the name of IFAE",
+    3096859: "'Qubits and Vacuum Amplitudes': a physics simulation that passes on an ML word",
+    2706471: "topological quantum neural networks; lattice gauge theories only as a possible application",
+    2000304: "3-XORSAT annealing; 'gauge theories' only as an analogy",
+    3205476: "banking IT root-cause analysis that reuses an IceCube network",
+    2738805: "'QCD' here means quantum circuit design",
+    2672696: "learning theory; high energy physics only as an example field",
+    2797013: "trapped-ion QML platform: the 'charged particles' are ions",
+    2098676: "quantum Monte Carlo algorithm; high energy physics only in a list of applications",
+    2832625: "state preparation; high-energy physics only in a list of applications",
+    2735940: "circuit derivatives; gauge theory only as a mathematical analogy",
+}
 _HEP_CASE_RE = re.compile(r"\b(" + "|".join(re.escape(t) for t in HEP_CONTEXT_CASE) + r")\b")
 
 # A QML phrase alone is not enough when the paper simulates physics on a quantum computer (lattice gauge theory with
@@ -135,7 +156,7 @@ def _fetch_one(query: str) -> list[dict]:
 
 def is_hep(rec: dict) -> bool:
     """True if the title or abstract contains a HEP context term (word boundaries; `HEP_CONTEXT_CASE` with its case)."""
-    text = areas.record_text(rec)
+    text = _NOT_HEP_RE.sub(" ", areas.record_text(rec))
     return bool(_HEP_RE.search(text) or _HEP_CASE_RE.search(text))
 
 
@@ -151,8 +172,9 @@ def is_qc(rec: dict) -> bool:
 
 
 def select(records: list[dict], keep=None) -> list[dict]:
-    """Keep HEP records (`is_hep`) for which `keep(record)` is also true (no extra test if `keep` is None)."""
-    return [r for r in records if is_hep(r) and (keep is None or keep(r))]
+    """Keep HEP records (`is_hep`), not in `EXCLUDE`, for which `keep(record)` is also true (no extra test if `keep`
+    is None)."""
+    return [r for r in records if r["control_number"] not in EXCLUDE and is_hep(r) and (keep is None or keep(r))]
 
 
 def fetch_records(query: str | list[str] = QUERY, cache: Path = CACHE, offline: bool | None = None,
@@ -162,7 +184,7 @@ def fetch_records(query: str | list[str] = QUERY, cache: Path = CACHE, offline: 
     query `QUERY`, which drops physics simulations without machine learning, and None for any other query. The cache keeps no abstracts; `full_out`, if given, gets the
     kept records with their abstracts. Offline: read `cache` only."""
     if _offline(offline):
-        return json.loads(Path(cache).read_text())["records"]
+        return [r for r in json.loads(Path(cache).read_text())["records"] if r["control_number"] not in EXCLUDE]
     queries = [query] if isinstance(query, str) else query
     merged: dict[int, dict] = {}
     for q in queries:

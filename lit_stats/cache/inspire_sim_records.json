@@ -18570,31 +18570,6 @@
 "areas": []
 },
 {
-"citation_count": 1,
-"control_number": 2000304,
-"titles": [
-{
-"source": "arXiv",
-"title": "Duality approach to quantum annealing of the 3-XORSAT problem"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph",
-"cond-mat.dis-nn",
-"cond-mat.stat-mech"
-],
-"value": "2106.06344"
-}
-],
-"earliest_date": "2021-06-11",
-"areas": [
-"lattice gauge theory and QFT dynamics",
-"reviews and roadmaps"
-]
-},
-{
 "citation_count": 0,
 "control_number": 1986416,
 "titles": [
@@ -19511,27 +19486,6 @@
 "scattering, parton showers and event generators",
 "reviews and roadmaps"
 ]
-},
-{
-"citation_count": 1,
-"control_number": 3129751,
-"titles": [
-{
-"source": "arXiv",
-"title": "End-to-end performance of quantum-accelerated large-scale linear algebra workflows"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph",
-"cs.ET"
-],
-"value": "2603.15515"
-}
-],
-"earliest_date": "2026-03-16",
-"areas": []
 },
 {
 "citation_count": 1,
@@ -21264,37 +21218,6 @@
 ]
 },
 {
-"citation_count": 28,
-"control_number": 2098676,
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph"
-],
-"value": "2206.10431"
-}
-],
-"titles": [
-{
-"source": "APS",
-"title": "Quantum computing quantum Monte Carlo algorithm"
-},
-{
-"source": "arXiv",
-"title": "Quantum Computing Quantum Monte Carlo"
-},
-{
-"source": "arXiv",
-"title": "Quantum computing quantum Monte Carlo algorithm"
-}
-],
-"earliest_date": "2022-06-21",
-"areas": [
-"quantum data and learning quantum systems",
-"reviews and roadmaps"
-]
-},
-{
 "citation_count": 16,
 "control_number": 2087104,
 "arxiv_eprints": [
@@ -21898,18 +21821,6 @@
 }
 ],
 "earliest_date": "2021-03-01",
-"areas": []
-},
-{
-"citation_count": 5,
-"control_number": 3079486,
-"titles": [
-{
-"source": "Springer",
-"title": "Startup Qilimanjaro\u2014towards a European full-stack coherent quantum annealer platform"
-}
-],
-"earliest_date": "2021-02-27",
 "areas": []
 },
 {
@@ -29498,28 +29409,6 @@
 ]
 },
 {
-"citation_count": 11,
-"control_number": 2735940,
-"titles": [
-{
-"source": "arXiv",
-"title": "Symmetric derivatives of parametrized quantum circuits"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph"
-],
-"value": "2312.06752"
-}
-],
-"earliest_date": "2023-12-11",
-"areas": [
-"lattice gauge theory and QFT dynamics"
-]
-},
-{
 "citation_count": 39,
 "control_number": 2658383,
 "arxiv_eprints": [
@@ -30313,30 +30202,6 @@
 ]
 },
 {
-"citation_count": 5,
-"control_number": 2832625,
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph"
-],
-"value": "2409.16194"
-}
-],
-"titles": [
-{
-"source": "IOP",
-"title": "Preparing ground and excited states using adiabatic CoVaR"
-},
-{
-"source": "arXiv",
-"title": "Preparing Ground and Excited States Using Adiabatic CoVaR"
-}
-],
-"earliest_date": "2024-09-24",
-"areas": []
-},
-{
 "citation_count": 31,
 "control_number": 2809910,
 "titles": [
@@ -30526,5 +30391,6 @@
 "lattice gauge theory and QFT dynamics"
 ]
 }
-]
+],
+"filter_note": "2027-01-02: re-filtered from the 2026-12-30 snapshot with EXCLUDE and the jet-engine rule"
 }

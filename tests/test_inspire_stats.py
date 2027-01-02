@@ -83,3 +83,20 @@ def test_area_tags():
     assert "anomaly detection" in tags and "neutrino physics" in tags
     assert "anomaly detection" in areas.COVERED and "neutrino physics" not in areas.COVERED
     assert areas.tag({"titles": [{"title": "Nothing to see"}]}) == []
+
+
+def test_jet_engine_is_not_hep():
+    rec = {"titles": [{"title": "A quantum neural network for jet-engine lifetime forecasting"}], "abstracts": []}
+    assert not st.is_hep(rec)
+    rec = {"titles": [{"title": "A quantum neural network for jet tagging"}], "abstracts": []}
+    assert st.is_hep(rec)
+
+
+def test_exclude_list_is_applied(tmp_path):
+    rec = {"control_number": next(iter(st.EXCLUDE)), "titles": [{"title": "quantum kernel at the LHC"}],
+           "earliest_date": "2020-01-01"}
+    assert st.select([rec]) == []
+    cache = tmp_path / "c.json"
+    cache.write_text(json.dumps({"records": [rec]}))
+    assert st.fetch_records(cache=cache, offline=True) == []
+

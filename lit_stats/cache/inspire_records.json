@@ -783,35 +783,6 @@
 ]
 },
 {
-"citation_count": 2,
-"control_number": 3096859,
-"titles": [
-{
-"source": "Acta Physica Polonica B Editorial Office",
-"title": "Qubits and Vacuum Amplitudes"
-},
-{
-"source": "arXiv",
-"title": "Qubits and Vacuum Amplitudes"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"hep-ph",
-"hep-ex",
-"quant-ph"
-],
-"value": "2601.00722"
-}
-],
-"earliest_date": "2026-01-02",
-"areas": [
-"jet clustering",
-"scattering, parton showers and event generators"
-]
-},
-{
 "citation_count": 0,
 "control_number": 3157024,
 "titles": [
@@ -1101,32 +1072,6 @@
 }
 ],
 "earliest_date": "2025-07-14",
-"areas": []
-},
-{
-"citation_count": 2,
-"control_number": 2945036,
-"titles": [
-{
-"source": "IEEE",
-"title": "Entangled Threats: A Unified Kill Chain Model for Quantum Machine Learning Security"
-},
-{
-"source": "arXiv",
-"title": "Entangled Threats: A Unified Kill Chain Model for Quantum Machine Learning Security"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph",
-"cs.CR",
-"cs.LG"
-],
-"value": "2507.08623"
-}
-],
-"earliest_date": "2025-07-11",
 "areas": []
 },
 {
@@ -1635,32 +1580,6 @@
 ]
 },
 {
-"citation_count": 1,
-"control_number": 2797013,
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph"
-],
-"value": "2406.06666"
-}
-],
-"titles": [
-{
-"source": "Springer",
-"title": "Quantum machine learning with canonical variables"
-},
-{
-"source": "arXiv",
-"title": "Quantum Machine Learning With Canonical Variables"
-}
-],
-"earliest_date": "2024-06-10",
-"areas": [
-"lattice gauge theory and QFT dynamics"
-]
-},
-{
 "citation_count": 13,
 "control_number": 2788456,
 "arxiv_eprints": [
@@ -1984,35 +1903,6 @@
 "areas": []
 },
 {
-"citation_count": 8,
-"control_number": 2738805,
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph",
-"cs.LG"
-],
-"value": "2312.11337"
-}
-],
-"titles": [
-{
-"source": "IEEE",
-"title": "Challenges for Reinforcement Learning in Quantum Circuit Design"
-},
-{
-"source": "arXiv",
-"title": "Challenges for Reinforcement Learning in Quantum Circuit Design"
-},
-{
-"source": "arXiv",
-"title": "Challenges for Reinforcement Learning in Quantum Computing"
-}
-],
-"earliest_date": "2023-12-18",
-"areas": []
-},
-{
 "citation_count": 2,
 "control_number": 2753399,
 "titles": [
@@ -2066,36 +1956,6 @@
 "earliest_date": "2023-10-16",
 "areas": [
 "tracking"
-]
-},
-{
-"citation_count": 1,
-"control_number": 2706471,
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph",
-"cond-mat.dis-nn",
-"gr-qc",
-"hep-th",
-"math.QA"
-],
-"value": "2310.03632"
-}
-],
-"titles": [
-{
-"source": "WILEY",
-"title": "Exact Evaluation of Hexagonal Spin-Networks for Topological Quantum Neural Networks"
-},
-{
-"source": "arXiv",
-"title": "The exact evaluation of hexagonal spin-networks and topological quantum neural networks"
-}
-],
-"earliest_date": "2023-10-05",
-"areas": [
-"lattice gauge theory and QFT dynamics"
 ]
 },
 {
@@ -2197,27 +2057,6 @@
 "scattering, parton showers and event generators",
 "quantum data and learning quantum systems"
 ]
-},
-{
-"citation_count": 68,
-"control_number": 2672696,
-"titles": [
-{
-"source": "arXiv",
-"title": "Exponential separations between classical and quantum learners"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph",
-"cs.LG"
-],
-"value": "2306.16028"
-}
-],
-"earliest_date": "2023-06-28",
-"areas": []
 },
 {
 "citation_count": 10,
@@ -3468,28 +3307,6 @@
 ]
 },
 {
-"citation_count": 28,
-"control_number": 1668149,
-"titles": [
-{
-"source": "arXiv",
-"title": "Classicalization Clearly: Quantum Transition into States of Maximal Memory Storage Capacity"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"hep-th",
-"cond-mat.dis-nn",
-"quant-ph"
-],
-"value": "1804.06154"
-}
-],
-"earliest_date": "2018-04-17",
-"areas": []
-},
-{
 "citation_count": 0,
 "control_number": 3180494,
 "titles": [
@@ -3921,31 +3738,6 @@
 "areas": []
 },
 {
-"citation_count": 1,
-"control_number": 2000304,
-"titles": [
-{
-"source": "arXiv",
-"title": "Duality approach to quantum annealing of the 3-XORSAT problem"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph",
-"cond-mat.dis-nn",
-"cond-mat.stat-mech"
-],
-"value": "2106.06344"
-}
-],
-"earliest_date": "2021-06-11",
-"areas": [
-"lattice gauge theory and QFT dynamics",
-"reviews and roadmaps"
-]
-},
-{
 "citation_count": 25,
 "control_number": 2710261,
 "arxiv_eprints": [
@@ -4001,18 +3793,6 @@
 "areas": [
 "event classification"
 ]
-},
-{
-"citation_count": 5,
-"control_number": 3079486,
-"titles": [
-{
-"source": "Springer",
-"title": "Startup Qilimanjaro\u2014towards a European full-stack coherent quantum annealer platform"
-}
-],
-"earliest_date": "2021-02-27",
-"areas": []
 },
 {
 "citation_count": 34,
@@ -4677,30 +4457,6 @@
 },
 {
 "citation_count": 0,
-"control_number": 3205476,
-"titles": [
-{
-"source": "arXiv",
-"title": "From IceCube to IT-Sphere: A Hybrid Quantum-Classical GNN for Banking IT Root Cause Analysis"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph",
-"cs.LG"
-],
-"value": "2609.22822"
-}
-],
-"earliest_date": "2026-09-19",
-"areas": [
-"neutrino physics",
-"astroparticle, cosmology, gravitational waves"
-]
-},
-{
-"citation_count": 0,
 "control_number": 3157281,
 "titles": [
 {
@@ -4960,18 +4716,6 @@
 },
 {
 "citation_count": 0,
-"control_number": 2823721,
-"titles": [
-{
-"source": "IEEE",
-"title": "Remaining Useful Life Estimation of Aircraft Engines Using Siamese Attention-Augmented Quantum Convolutional Neural Networks"
-}
-],
-"earliest_date": "2024-04-12",
-"areas": []
-},
-{
-"citation_count": 0,
 "control_number": 3231402,
 "titles": [
 {
@@ -5186,27 +4930,6 @@
 },
 {
 "citation_count": 1,
-"control_number": 3129751,
-"titles": [
-{
-"source": "arXiv",
-"title": "End-to-end performance of quantum-accelerated large-scale linear algebra workflows"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph",
-"cs.ET"
-],
-"value": "2603.15515"
-}
-],
-"earliest_date": "2026-03-16",
-"areas": []
-},
-{
-"citation_count": 1,
 "control_number": 3098508,
 "titles": [
 {
@@ -5273,39 +4996,6 @@
 "lattice gauge theory and QFT dynamics",
 "reviews and roadmaps"
 ]
-},
-{
-"citation_count": 5,
-"control_number": 2916667,
-"arxiv_eprints": [
-{
-"categories": [
-"cs.LG",
-"quant-ph"
-],
-"value": "2504.20823"
-}
-],
-"titles": [
-{
-"source": "MDPI",
-"title": "Hybrid Quantum Recurrent Neural Network for Remaining Useful Life Prediction of Turbofan Engines"
-},
-{
-"source": "arXiv",
-"title": "Hybrid quantum recurrent neural network for remaining useful life prediction of turbofan engines"
-},
-{
-"source": "arXiv",
-"title": "Hybrid quantum recurrent neural network for remaining useful life prediction"
-},
-{
-"source": "arXiv",
-"title": "Hybrid Quantum Recurrent Neural Network For Remaining Useful Life Prediction"
-}
-],
-"earliest_date": "2025-04-29",
-"areas": []
 },
 {
 "citation_count": 0,
@@ -5572,37 +5262,6 @@
 "earliest_date": "2022-10-24",
 "areas": [
 "tracking"
-]
-},
-{
-"citation_count": 28,
-"control_number": 2098676,
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph"
-],
-"value": "2206.10431"
-}
-],
-"titles": [
-{
-"source": "APS",
-"title": "Quantum computing quantum Monte Carlo algorithm"
-},
-{
-"source": "arXiv",
-"title": "Quantum Computing Quantum Monte Carlo"
-},
-{
-"source": "arXiv",
-"title": "Quantum computing quantum Monte Carlo algorithm"
-}
-],
-"earliest_date": "2022-06-21",
-"areas": [
-"quantum data and learning quantum systems",
-"reviews and roadmaps"
 ]
 },
 {
@@ -6100,28 +5759,6 @@
 ]
 },
 {
-"citation_count": 11,
-"control_number": 2735940,
-"titles": [
-{
-"source": "arXiv",
-"title": "Symmetric derivatives of parametrized quantum circuits"
-}
-],
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph"
-],
-"value": "2312.06752"
-}
-],
-"earliest_date": "2023-12-11",
-"areas": [
-"lattice gauge theory and QFT dynamics"
-]
-},
-{
 "citation_count": 4,
 "control_number": 3204930,
 "titles": [
@@ -6275,30 +5912,6 @@
 "areas": [
 "flavour and jet tagging"
 ]
-},
-{
-"citation_count": 5,
-"control_number": 2832625,
-"arxiv_eprints": [
-{
-"categories": [
-"quant-ph"
-],
-"value": "2409.16194"
-}
-],
-"titles": [
-{
-"source": "IOP",
-"title": "Preparing ground and excited states using adiabatic CoVaR"
-},
-{
-"source": "arXiv",
-"title": "Preparing Ground and Excited States Using Adiabatic CoVaR"
-}
-],
-"earliest_date": "2024-09-24",
-"areas": []
 },
 {
 "citation_count": 3,
@@ -6692,5 +6305,6 @@
 "anomaly detection"
 ]
 }
-]
+],
+"filter_note": "2027-01-02: re-filtered from the 2026-12-30 snapshot with EXCLUDE and the jet-engine rule"
 }
